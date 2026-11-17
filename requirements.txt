@@ -1,0 +1,14 @@
+# Versi di bawah = versi yang dipakai saat pipeline dijalankan (Python 3.12, CPU).
+python-dotenv==1.2.1
+numpy==2.4.6
+pandas==3.0.3
+scipy>=1.14          # uji signifikansi (Friedman, Wilcoxon, studentized range utk Nemenyi)
+scikit-learn>=1.5    # audit query (TF-IDF) di querygen.py
+matplotlib==3.11.0
+seaborn==0.13.2
+tqdm==4.67.3
+tiktoken==0.13.0
+torch==2.12.0
+transformers==5.12.1
+sentence-transformers==5.6.0
+qdrant-client==1.18.0

@@ -1,0 +1,138 @@
+{
+  "T001": {
+    "query_id": "B03-Q5",
+    "ground_truth_label": 0
+  },
+  "T002": {
+    "query_id": "B08-Q7",
+    "ground_truth_label": 0
+  },
+  "T003": {
+    "query_id": "B06-Q1",
+    "ground_truth_label": 1
+  },
+  "T004": {
+    "query_id": "B15-Q3",
+    "ground_truth_label": 1
+  },
+  "T005": {
+    "query_id": "B11-Q5",
+    "ground_truth_label": 1
+  },
+  "T006": {
+    "query_id": "B18-Q7",
+    "ground_truth_label": 1
+  },
+  "T007": {
+    "query_id": "B24-Q5",
+    "ground_truth_label": 0
+  },
+  "T008": {
+    "query_id": "B02-Q1",
+    "ground_truth_label": 1
+  },
+  "T009": {
+    "query_id": "B17-Q6",
+    "ground_truth_label": 1
+  },
+  "T010": {
+    "query_id": "B02-Q1",
+    "ground_truth_label": 0
+  },
+  "T011": {
+    "query_id": "B12-Q6",
+    "ground_truth_label": 1
+  },
+  "T012": {
+    "query_id": "B24-Q5",
+    "ground_truth_label": 1
+  },
+  "T013": {
+    "query_id": "B11-Q5",
+    "ground_truth_label": 0
+  },
+  "T014": {
+    "query_id": "B05-Q7",
+    "ground_truth_label": 0
+  },
+  "T015": {
+    "query_id": "B05-Q7",
+    "ground_truth_label": 1
+  },
+  "T016": {
+    "query_id": "B18-Q7",
+    "ground_truth_label": 0
+  },
+  "T017": {
+    "query_id": "B04-Q6",
+    "ground_truth_label": 1
+  },
+  "T018": {
+    "query_id": "B10-Q3",
+    "ground_truth_label": 1
+  },
+  "T019": {
+    "query_id": "B01-Q1",
+    "ground_truth_label": 1
+  },
+  "T020": {
+    "query_id": "B21-Q3",
+    "ground_truth_label": 1
+  },
+  "T021": {
+    "query_id": "B15-Q3",
+    "ground_truth_label": 0
+  },
+  "T022": {
+    "query_id": "B08-Q7",
+    "ground_truth_label": 1
+  },
+  "T023": {
+    "query_id": "B14-Q1",
+    "ground_truth_label": 1
+  },
+  "T024": {
+    "query_id": "B25-Q1",
+    "ground_truth_label": 0
+  },
+  "T025": {
+    "query_id": "B12-Q6",
+    "ground_truth_label": 0
+  },
+  "T026": {
+    "query_id": "B06-Q1",
+    "ground_truth_label": 0
+  },
+  "T027": {
+    "query_id": "B14-Q1",
+    "ground_truth_label": 0
+  },
+  "T028": {
+    "query_id": "B10-Q3",
+    "ground_truth_label": 0
+  },
+  "T029": {
+    "query_id": "B03-Q5",
+    "ground_truth_label": 1
+  },
+  "T030": {
+    "query_id": "B25-Q1",
+    "ground_truth_label": 1
+  },
+  "T031": {
+    "query_id": "B21-Q3",
+    "ground_truth_label": 0
+  },
+  "T032": {
+    "query_id": "B17-Q6",
+    "ground_truth_label": 0
+  },
+  "T033": {
+    "query_id": "B01-Q1",
+    "ground_truth_label": 0
+  },
+  "T034": {
+    "query_id": "B04-Q6",
+    "ground_truth_label": 0
+  }
+}

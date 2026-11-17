@@ -1,0 +1,29 @@
+# Daftar buku (source_file) yang dipakai sebagai knowledge base, 1 nama per baris.
+# Dihasilkan dari aturan default: kelas 10 & bukan buku guru (BG) -> 25 buku dari 128 file yang ada.
+# Skripsi menyebut 26 buku: TAMBAH/KURANGI baris di sini sampai tepat 26 (baris berawalan # diabaikan).
+# Perhatikan: beberapa mapel punya 2 versi (mis. 'Bahasa_Indonesia_BS_KLS_X_Rev' dan 'Kelas X Bahasa Indonesia BS press').
+Bahasa_Indonesia_BS_KLS_X_Rev
+Dasar-Kimia-Analisis-BS-KLS-X
+Informatika_BS_KLS_X_Rev
+IPA_BS_KLS_X_Rev
+IPS_BS_KLS_X_Rev
+Islam-BS-KLS-X
+Katolik-BS-KLS-X
+Kelas 10 Hindu BS press
+Kelas 10 Islam BS press
+Kelas 10 Katolik BS press
+Kelas 10 Khonghucu BS press
+Kelas 10 Kristen BS press
+Kelas X Bahasa Indonesia BS press
+Kelas X Bahasa Inggris BS press
+Kelas X Matematika BS press
+Kelas X PJOK BS press
+Kelas X PPKn BS press
+Kelas X Prakarya dan Kewirausahaan BS Sem 1 press
+Kelas X Prakarya dan Kewirausahaan BS Sem 2 press
+Kelas X Sejarah BS press
+Kelas X Seni Budaya BS Sem 1 press
+Kelas X Seni Budaya BS Sem 2 press
+Matematika_BS_KLS_X_Rev
+PJOK_BS_KLS_X
+Sejarah-BS-KLS-X
