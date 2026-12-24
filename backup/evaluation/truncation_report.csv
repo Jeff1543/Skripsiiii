@@ -1,7 +1,0 @@
-chunking,model,n_chunks,pct_over_limit,median_tokens,p95_tokens,max_tokens
-semantic,splade,7518,42.57781324820431,446.0,1193.0,6578
-semantic,reranker,7518,18.981111997871775,258.0,675.0,3888
-hierarchical,splade,8409,33.82090617195861,386.0,915.0,1301
-hierarchical,reranker,8409,6.350338922582948,224.0,536.0,1061
-hybrid,splade,8500,33.27058823529412,383.0,899.0,1288
-hybrid,reranker,8500,5.752941176470588,222.0,524.0,1061

@@ -1,9 +1,0 @@
-{
-  "total_chunks": 8409,
-  "alignment": {
-    "n_chunks": 8409,
-    "n_aligned": 8383,
-    "n_exact": 2560,
-    "rate": 0.9969080746818885
-  }
-}
