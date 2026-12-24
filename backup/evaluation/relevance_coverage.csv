@@ -1,0 +1,4 @@
+chunking,n_queries,n_without_relevant_chunk,mean_relevant_chunks,max_relevant_chunks
+semantic,175,2,1.1942857142857144,3
+hierarchical,175,0,1.1714285714285715,3
+hybrid,175,0,1.1657142857142857,3

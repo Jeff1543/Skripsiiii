@@ -52,7 +52,7 @@ TEMPLATE_PATH = config.GROUND_TRUTH_DIR / "queries_template.json"
 REVIEW_PATH = config.GROUND_TRUTH_DIR / "query_review.csv"
 MANUAL_DIR = config.GROUND_TRUTH_DIR / "manual_llm"
 
-DEFAULT_MODEL = "claude-sonnet-5-5"
+DEFAULT_MODEL = None  # model default di backend Anthropic/OpenAI-compatible (bisa diubah lewat env QUERYGEN_MODEL)
 MAX_COPY_WORDS = 7           # >= segini kata berurutan sama dengan evidence dianggap menyalin kalimat
 MIN_WORDS, MAX_WORDS = 6, 40
 AMBIGUITY_SIM = 0.6          # kemiripan TF-IDF evidence vs paragraf buku LAIN yang dianggap "padanan"
@@ -214,7 +214,8 @@ class AnthropicBackend:
 
     def __init__(self, model: Optional[str] = None, api_key: Optional[str] = None, max_tokens: int = 4000,
                  base_url: str = "https://api.anthropic.com", timeout: int = 180, max_attempts: int = 5,
-                 backoff: float = 2.0):
+                 backoff: float = 2.0, temperature: Optional[float] = None):
+        self.temperature = temperature   # None = bawaan API; isi 0.0 untuk penilaian yang dapat diulang (LLM judge)
         self.model = model or os.getenv("QUERYGEN_MODEL") or DEFAULT_MODEL
         self.api_key = api_key or os.getenv("ANTHROPIC_API_KEY")
         if not self.api_key:
@@ -224,10 +225,13 @@ class AnthropicBackend:
         self.backoff = backoff
 
     def __call__(self, system: str, user: str) -> str:
-        body = json.dumps({
+        payload = {
             "model": self.model, "max_tokens": self.max_tokens, "system": system,
             "messages": [{"role": "user", "content": user}],
-        }).encode("utf-8")
+        }
+        if self.temperature is not None:
+            payload["temperature"] = self.temperature
+        body = json.dumps(payload).encode("utf-8")
         headers = {"content-type": "application/json", "x-api-key": self.api_key, "anthropic-version": "2023-06-01"}
         for attempt in range(1, self.max_attempts + 1):
             try:
@@ -270,7 +274,10 @@ class OpenAICompatibleBackend:
     def _post(self, model: str, system: str, user: str) -> str:
         body = {"model": model, "messages": [{"role": "system", "content": system},
                                              {"role": "user", "content": user}], **self.extra}
-        headers = {"content-type": "application/json"}
+        # User-Agent bawaan urllib ("Python-urllib/3.x") diblokir Cloudflare di depan sebagian penyedia
+        # (mis. Groq: HTTP 403 "error code: 1010"), jadi dikirim User-Agent sendiri.
+        headers = {"content-type": "application/json", "accept": "application/json",
+                   "user-agent": "skripsi-rag-pipeline/1.0"}
         if self.api_key:
             headers["authorization"] = f"Bearer {self.api_key}"
         req = urllib.request.Request(f"{self.base_url}/chat/completions", data=json.dumps(body).encode("utf-8"),

@@ -80,6 +80,10 @@ import antar-modul (mis. `from cleaning import ...`) tetap jalan meski dijalanka
 
 **Definisi relevansi.** Chunk relevan bila irisan karakternya dengan span ground truth >= `RELEVANCE_MIN_OVERLAP` (0.5) x min(panjang chunk, panjang span). Recall@5 = chunk relevan di Top-5 / semua chunk relevan di koleksi itu untuk query tsb. Query yang tidak punya chunk relevan di suatu koleksi tetap dihitung (skor 0) dan ditandai `n_relevant = 0`, supaya himpunan query identik di semua konfigurasi.
 
+## Penilaian Relevansi: Manusia vs LLM Judge
+
+`src/llm_judge.py` menilai lembar yang sama (`teacher_sheet.csv`) dengan LLM, lalu membandingkannya dengan dua penilai manusia (dosen dan mahasiswa). Langkah-langkahnya ada di `main.ipynb` (bagian "Penilaian relevansi: manusia vs LLM judge"). Test: `python tests/test_llm_judge.py` (LLM palsu, tanpa API key).
+
 ## Hal yang perlu diputuskan sebelum menjalankan eksperimen
 
 - **Batas 512 token**: SPLADE dan reranker memotong input di 512 token, sedangkan `MAX_TOKENS` = 1000 (hitungan tiktoken). Jalankan `diagnostics.truncation_report()` setelah chunking; kalau banyak chunk terpotong, turunkan `config.MAX_TOKENS` lalu ulangi chunking, atau tulis sebagai keterbatasan.

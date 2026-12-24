@@ -1,0 +1,91 @@
+chunking,retrieval,rank,relevan,skor,buku,halaman,chunk_index,token,cuplikan
+semantic,sparse,1,0,0.0,IPA_BS_KLS_X_Rev,237,306,190,Apa saja potensi alam di daerah kalian yang dapat dimanfaatkan sebagai sumber energi? Tidak hanya individu dan masyaraka
+semantic,sparse,2,0,0.0,Kelas 10 Katolik BS press,108,131,445,Apa bedanya tradisi dalam masyarakat pada umumnya dengan tradisi yang ada dalam Gereja? Apa peran/fungsi tradisi dalam G
+semantic,sparse,3,0,0.0,Islam-BS-KLS-X,63,74,621,"Sehingga tidak jarang, sengaja diciptakanlah fitnah dan adu domba untuk menjatuhkan mukmin lainnya. #### Contoh riil dal"
+semantic,sparse,4,0,0.0,Kelas 10 Kristen BS press,160,208,251,"Apa saja ketakutan yang ada dalam diri kamu? Dalam kaitannya dengan poin a di atas, apa yang dapat kamu lakukan sebagai "
+semantic,sparse,5,0,0.0,Dasar-Kimia-Analisis-BS-KLS-X,131,167,444,"Contohnya, terkena uap peralatan dengan temperatur tinggi atau kecelakaan akibat pecahan peralatan yang terbuat dari kac"
+semantic,dense,1,1,0.6816776,Bahasa_Indonesia_BS_KLS_X_Rev,26,15,372,"Air Sungai Sa'ua berwarna kecokelatan dan keruh. Sungai Sa'ua tercemar akibat pembuangan sampah, penambangan pasir ataup"
+semantic,dense,2,0,0.579172,Bahasa_Indonesia_BS_KLS_X_Rev,26,16,305,"Selain itu, pembukaan lahan pertanian di sepanjang pinggir sungai membuat sinar matahari dengan leluasa masuk ke dalam d"
+semantic,dense,3,0,0.54464656,Sejarah-BS-KLS-X,81,88,942,"D. (2018). Perempuan Bicara dalam Majalah Dunia Wanita : Kesetaraan Gender dalam Rumah Tangga di Indonesia, 1950-an. Lem"
+semantic,dense,4,0,0.5274267,Kelas X Sejarah BS press,63,72,176,"Beberapa alat dari batu ditemukan di daerah ini. Seorang ahli, von Koeningwald dalam penelitiannya pada tahun 1935 telah"
+semantic,dense,5,0,0.5244931,IPS_BS_KLS_X_Rev,246,327,531,"Menurut penelitian Dosen Ilmu Komunikasi Universitas Al Asyariah Mandar, Ulya Sunani, perahu sandeq merupakan perahu ber"
+semantic,hybrid,1,1,0.03047794966520434,Bahasa_Indonesia_BS_KLS_X_Rev,26,15,372,"Air Sungai Sa'ua berwarna kecokelatan dan keruh. Sungai Sa'ua tercemar akibat pembuangan sampah, penambangan pasir ataup"
+semantic,hybrid,2,0,0.01639344262295082,IPA_BS_KLS_X_Rev,237,306,190,Apa saja potensi alam di daerah kalian yang dapat dimanfaatkan sebagai sumber energi? Tidak hanya individu dan masyaraka
+semantic,hybrid,3,0,0.016129032258064516,Bahasa_Indonesia_BS_KLS_X_Rev,26,16,305,"Selain itu, pembukaan lahan pertanian di sepanjang pinggir sungai membuat sinar matahari dengan leluasa masuk ke dalam d"
+semantic,hybrid,4,0,0.016129032258064516,Kelas 10 Katolik BS press,108,131,445,Apa bedanya tradisi dalam masyarakat pada umumnya dengan tradisi yang ada dalam Gereja? Apa peran/fungsi tradisi dalam G
+semantic,hybrid,5,0,0.015873015873015872,Sejarah-BS-KLS-X,81,88,942,"D. (2018). Perempuan Bicara dalam Majalah Dunia Wanita : Kesetaraan Gender dalam Rumah Tangga di Indonesia, 1950-an. Lem"
+semantic,sparse_reranker,1,1,0.9941773414611816,Bahasa_Indonesia_BS_KLS_X_Rev,26,15,372,"Air Sungai Sa'ua berwarna kecokelatan dan keruh. Sungai Sa'ua tercemar akibat pembuangan sampah, penambangan pasir ataup"
+semantic,sparse_reranker,2,0,0.0003183022199664265,Kelas X Seni Budaya BS Sem 2 press,170,193,887,"Apakah kegiatan merancang dalam pementasan teater tradisional diperlukan? Pada awal pembentukannya teater tradisional, b"
+semantic,sparse_reranker,3,0,4.623740824172273e-05,IPS_BS_KLS_X_Rev,137,176,318,"Namun, penjelasan spesifik untuk setiap aspek belum disediakan dalam tabel ini. ### 2. Jejak Hubungan Awal India dan Nus"
+semantic,sparse_reranker,4,0,3.769247996388003e-05,Kelas X Sejarah BS press,150,213,421,Informasi kunci untuk pembaca adalah bahwa gambar ini mewakili kehidupan dan aktivitas pertanian dalam konteks budaya at
+semantic,sparse_reranker,5,0,3.744620335055515e-05,Kelas 10 Islam BS press,147,218,597,"Ia lahir di tengah-tengah masyarakat yang sangat jauh dari nilai-nilai kesusilaan. Mabuk-mabukan, merampok , memperkosa,"
+semantic,dense_reranker,1,1,0.9941773414611816,Bahasa_Indonesia_BS_KLS_X_Rev,26,15,372,"Air Sungai Sa'ua berwarna kecokelatan dan keruh. Sungai Sa'ua tercemar akibat pembuangan sampah, penambangan pasir ataup"
+semantic,dense_reranker,2,0,0.3051247298717499,Kelas X Sejarah BS press,63,72,176,"Beberapa alat dari batu ditemukan di daerah ini. Seorang ahli, von Koeningwald dalam penelitiannya pada tahun 1935 telah"
+semantic,dense_reranker,3,0,0.07751829922199249,Kelas X Sejarah BS press,150,212,244,Sawah dan ladang dikerjakan secukupnya dan dikerjakan secara bergiliran. Hal ini maksudnya agar tanah tetap subur dan ti
+semantic,dense_reranker,4,0,0.026359403505921364,Kelas X Sejarah BS press,184,254,957,Islam dan Jaringan Perdagangan Antarpulau ###  Mengamati Lingkungan Kepulauan Indonesia memiliki laut dan daratan yang 
+semantic,dense_reranker,5,0,0.01992756687104702,Sejarah-BS-KLS-X,81,88,942,"D. (2018). Perempuan Bicara dalam Majalah Dunia Wanita : Kesetaraan Gender dalam Rumah Tangga di Indonesia, 1950-an. Lem"
+semantic,hybrid_reranker,1,1,0.9941773414611816,Bahasa_Indonesia_BS_KLS_X_Rev,26,15,372,"Air Sungai Sa'ua berwarna kecokelatan dan keruh. Sungai Sa'ua tercemar akibat pembuangan sampah, penambangan pasir ataup"
+semantic,hybrid_reranker,2,0,0.3051247298717499,Kelas X Sejarah BS press,63,72,176,"Beberapa alat dari batu ditemukan di daerah ini. Seorang ahli, von Koeningwald dalam penelitiannya pada tahun 1935 telah"
+semantic,hybrid_reranker,3,0,0.01992756687104702,Sejarah-BS-KLS-X,81,88,942,"D. (2018). Perempuan Bicara dalam Majalah Dunia Wanita : Kesetaraan Gender dalam Rumah Tangga di Indonesia, 1950-an. Lem"
+semantic,hybrid_reranker,4,0,0.006491587031632662,Kelas X Prakarya dan Kewirausahaan BS Sem 1 press,39,35,580,"Pada masa awal peradaban, manusia menggunakan cara paling sederhana untuk transportasi jarak jauh. Manusia menggunakan k"
+semantic,hybrid_reranker,5,0,0.004682084545493126,Kelas X Sejarah BS press,65,77,258,Di daerah ini banyak ditemukan alat-alat dari batu dan juga alat-alat dari tulang. Alat-alat dari tulang ini berasal dar
+hierarchical,sparse,1,1,0.0,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hierarchical,sparse,2,0,0.0,Katolik-BS-KLS-X,55,65,350,Dialogkanlah dengan temanmu beberapa pertanyaan pendalaman berikut! - Bagaimana kesan kalian dengan ketika membaca cerit
+hierarchical,sparse,3,0,0.0,Informatika_BS_KLS_X_Rev,177,252,295,"apakah perangkat lunak yang digunakan memiliki lisensi yang benar/ tidak. Padahal, dari kacamata hukum, tindakan menggun"
+hierarchical,sparse,4,0,0.0,Kelas 10 Islam BS press,86,130,432,"Untuk menghindari bahaya penyiksaan, Nabi Muhammad saw. menyarankan para pengikutnya untuk hijrah ke Abisinia (Habsyi). "
+hierarchical,sparse,5,0,0.0,Kelas 10 Kristen BS press,61,67,332,"Perkemahan ini dimaksudkan untuk mengatasi trauma yang disebabkan oleh konflik di kedua daerah itu, terutama di kalangan"
+hierarchical,dense,1,1,0.6945488,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hierarchical,dense,2,0,0.63054657,Sejarah-BS-KLS-X,82,92,449,**🖼️ Gambar/Diagram** **Deskripsi Visual:** Gambar ini menunjukkan sebuah acara tradisional di mana banyak orang berpart
+hierarchical,dense,3,0,0.57781565,Sejarah-BS-KLS-X,83,93,427,"Tengah, yang telah dipraktikkan sejak abad ke-16. Sasi ini mengatur kapan ikan lompa bisa dipanen oleh masyarakat. Ikan "
+hierarchical,dense,4,0,0.5173123,IPS_BS_KLS_X_Rev,246,345,318,Jenis kegiatan: Tugas individu Bacalah artikel di bawah ini dengan cermat. - Kerjakan tugas dengan baik. - Presentasikan
+hierarchical,dense,5,0,0.5124391,IPS_BS_KLS_X_Rev,60,71,490,Jenis kegiatan: Tugas berpasangan Bacalah artikel di bawah ini dengan cermat. - Tulislah temuanmu dan kemukakan di kelas
+hierarchical,hybrid,1,1,0.03278688524590164,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hierarchical,hybrid,2,0,0.016129032258064516,Sejarah-BS-KLS-X,82,92,449,**🖼️ Gambar/Diagram** **Deskripsi Visual:** Gambar ini menunjukkan sebuah acara tradisional di mana banyak orang berpart
+hierarchical,hybrid,3,0,0.016129032258064516,Katolik-BS-KLS-X,55,65,350,Dialogkanlah dengan temanmu beberapa pertanyaan pendalaman berikut! - Bagaimana kesan kalian dengan ketika membaca cerit
+hierarchical,hybrid,4,0,0.015873015873015872,Sejarah-BS-KLS-X,83,93,427,"Tengah, yang telah dipraktikkan sejak abad ke-16. Sasi ini mengatur kapan ikan lompa bisa dipanen oleh masyarakat. Ikan "
+hierarchical,hybrid,5,0,0.015873015873015872,Informatika_BS_KLS_X_Rev,177,252,295,"apakah perangkat lunak yang digunakan memiliki lisensi yang benar/ tidak. Padahal, dari kacamata hukum, tindakan menggun"
+hierarchical,sparse_reranker,1,1,0.9055742621421814,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hierarchical,sparse_reranker,2,0,0.0011246507056057453,Islam-BS-KLS-X,64,88,187,"Berkembang pesatnya dunia teknologi, informasi dan komunikasi semakin menjadikan inovatif dan kreatifnya smart people di"
+hierarchical,sparse_reranker,3,0,3.759426545002498e-05,Kelas X PPKn BS press,174,216,384,Bela negara yang dilakukan oleh warga negara merupakan hak dan kewajiban membela serta mempertahankan kemerdekaan dan ke
+hierarchical,sparse_reranker,4,0,3.7435991544043645e-05,Matematika_BS_KLS_X_Rev,134,155,193,"Apakah kamu menjawab ya untuk semua pertanyaan berikut? Jika ada pertanyaan yang kamu jawab tidak, apa yang perlu kamu l"
+hierarchical,sparse_reranker,5,0,3.743349225260317e-05,IPS_BS_KLS_X_Rev,249,349,542,Persoalan kesetaraan gender masih terjadi di Indonesia bahkan masyarakat global. Meskipun kesempatan bagi laki-laki dan 
+hierarchical,dense_reranker,1,1,0.9055742621421814,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hierarchical,dense_reranker,2,0,0.7838207483291626,IPS_BS_KLS_X_Rev,246,345,318,Jenis kegiatan: Tugas individu Bacalah artikel di bawah ini dengan cermat. - Kerjakan tugas dengan baik. - Presentasikan
+hierarchical,dense_reranker,3,0,0.1252860128879547,Kelas X Sejarah BS press,63,73,289,"Kebudayaan ini berkembang di daerah Pacitan, Jawa Timur. Beberapa alat dari batu ditemukan di daerah ini. Seorang ahli, "
+hierarchical,dense_reranker,4,0,0.07775852829217911,Sejarah-BS-KLS-X,82,92,449,**🖼️ Gambar/Diagram** **Deskripsi Visual:** Gambar ini menunjukkan sebuah acara tradisional di mana banyak orang berpart
+hierarchical,dense_reranker,5,0,0.007761494256556034,Kelas X Sejarah BS press,150,179,533,**🖼️ Gambar/Diagram** **Deskripsi Visual:** Gambar ini menunjukkan relief dari sebuah perahu kuno yang tampaknya bergera
+hierarchical,hybrid_reranker,1,1,0.9055742621421814,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hierarchical,hybrid_reranker,2,0,0.7838207483291626,IPS_BS_KLS_X_Rev,246,345,318,Jenis kegiatan: Tugas individu Bacalah artikel di bawah ini dengan cermat. - Kerjakan tugas dengan baik. - Presentasikan
+hierarchical,hybrid_reranker,3,0,0.1252860128879547,Kelas X Sejarah BS press,63,73,289,"Kebudayaan ini berkembang di daerah Pacitan, Jawa Timur. Beberapa alat dari batu ditemukan di daerah ini. Seorang ahli, "
+hierarchical,hybrid_reranker,4,0,0.07775852829217911,Sejarah-BS-KLS-X,82,92,449,**🖼️ Gambar/Diagram** **Deskripsi Visual:** Gambar ini menunjukkan sebuah acara tradisional di mana banyak orang berpart
+hierarchical,hybrid_reranker,5,0,0.007619879674166441,IPS_BS_KLS_X_Rev,60,71,490,Jenis kegiatan: Tugas berpasangan Bacalah artikel di bawah ini dengan cermat. - Tulislah temuanmu dan kemukakan di kelas
+hybrid,sparse,1,1,0.0,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hybrid,sparse,2,0,0.0,Katolik-BS-KLS-X,55,65,350,Dialogkanlah dengan temanmu beberapa pertanyaan pendalaman berikut! - Bagaimana kesan kalian dengan ketika membaca cerit
+hybrid,sparse,3,0,0.0,Informatika_BS_KLS_X_Rev,177,256,295,"apakah perangkat lunak yang digunakan memiliki lisensi yang benar/ tidak. Padahal, dari kacamata hukum, tindakan menggun"
+hybrid,sparse,4,0,0.0,Kelas 10 Islam BS press,86,130,432,"Untuk menghindari bahaya penyiksaan, Nabi Muhammad saw. menyarankan para pengikutnya untuk hijrah ke Abisinia (Habsyi). "
+hybrid,sparse,5,0,0.0,Kelas 10 Kristen BS press,61,67,332,"Perkemahan ini dimaksudkan untuk mengatasi trauma yang disebabkan oleh konflik di kedua daerah itu, terutama di kalangan"
+hybrid,dense,1,1,0.6945488,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hybrid,dense,2,0,0.63054657,Sejarah-BS-KLS-X,82,92,449,**🖼️ Gambar/Diagram** **Deskripsi Visual:** Gambar ini menunjukkan sebuah acara tradisional di mana banyak orang berpart
+hybrid,dense,3,0,0.57781565,Sejarah-BS-KLS-X,83,93,427,"Tengah, yang telah dipraktikkan sejak abad ke-16. Sasi ini mengatur kapan ikan lompa bisa dipanen oleh masyarakat. Ikan "
+hybrid,dense,4,0,0.5173123,IPS_BS_KLS_X_Rev,246,356,318,Jenis kegiatan: Tugas individu Bacalah artikel di bawah ini dengan cermat. - Kerjakan tugas dengan baik. - Presentasikan
+hybrid,dense,5,0,0.5124391,IPS_BS_KLS_X_Rev,60,76,490,Jenis kegiatan: Tugas berpasangan Bacalah artikel di bawah ini dengan cermat. - Tulislah temuanmu dan kemukakan di kelas
+hybrid,hybrid,1,1,0.03278688524590164,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hybrid,hybrid,2,0,0.016129032258064516,Sejarah-BS-KLS-X,82,92,449,**🖼️ Gambar/Diagram** **Deskripsi Visual:** Gambar ini menunjukkan sebuah acara tradisional di mana banyak orang berpart
+hybrid,hybrid,3,0,0.016129032258064516,Katolik-BS-KLS-X,55,65,350,Dialogkanlah dengan temanmu beberapa pertanyaan pendalaman berikut! - Bagaimana kesan kalian dengan ketika membaca cerit
+hybrid,hybrid,4,0,0.015873015873015872,Sejarah-BS-KLS-X,83,93,427,"Tengah, yang telah dipraktikkan sejak abad ke-16. Sasi ini mengatur kapan ikan lompa bisa dipanen oleh masyarakat. Ikan "
+hybrid,hybrid,5,0,0.015873015873015872,Informatika_BS_KLS_X_Rev,177,256,295,"apakah perangkat lunak yang digunakan memiliki lisensi yang benar/ tidak. Padahal, dari kacamata hukum, tindakan menggun"
+hybrid,sparse_reranker,1,1,0.9055742621421814,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hybrid,sparse_reranker,2,0,0.0011246507056057453,Islam-BS-KLS-X,64,89,187,"Berkembang pesatnya dunia teknologi, informasi dan komunikasi semakin menjadikan inovatif dan kreatifnya smart people di"
+hybrid,sparse_reranker,3,0,3.759426545002498e-05,Kelas X PPKn BS press,174,216,384,Bela negara yang dilakukan oleh warga negara merupakan hak dan kewajiban membela serta mempertahankan kemerdekaan dan ke
+hybrid,sparse_reranker,4,0,3.7435991544043645e-05,Matematika_BS_KLS_X_Rev,134,157,193,"Apakah kamu menjawab ya untuk semua pertanyaan berikut? Jika ada pertanyaan yang kamu jawab tidak, apa yang perlu kamu l"
+hybrid,sparse_reranker,5,0,3.7431636883411556e-05,Kelas 10 Islam BS press,86,130,432,"Untuk menghindari bahaya penyiksaan, Nabi Muhammad saw. menyarankan para pengikutnya untuk hijrah ke Abisinia (Habsyi). "
+hybrid,dense_reranker,1,1,0.9055742621421814,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hybrid,dense_reranker,2,0,0.7838207483291626,IPS_BS_KLS_X_Rev,246,356,318,Jenis kegiatan: Tugas individu Bacalah artikel di bawah ini dengan cermat. - Kerjakan tugas dengan baik. - Presentasikan
+hybrid,dense_reranker,3,0,0.1252860128879547,Kelas X Sejarah BS press,63,73,289,"Kebudayaan ini berkembang di daerah Pacitan, Jawa Timur. Beberapa alat dari batu ditemukan di daerah ini. Seorang ahli, "
+hybrid,dense_reranker,4,0,0.07775852829217911,Sejarah-BS-KLS-X,82,92,449,**🖼️ Gambar/Diagram** **Deskripsi Visual:** Gambar ini menunjukkan sebuah acara tradisional di mana banyak orang berpart
+hybrid,dense_reranker,5,0,0.014935202896595001,Kelas X Seni Budaya BS Sem 1 press,109,139,237,"Elemen utama yang terlihat adalah berbagai ukuran dan bentuk alat musik bambu, yang mungkin digunakan untuk menciptakan "
+hybrid,hybrid_reranker,1,1,0.9055742621421814,Bahasa_Indonesia_BS_KLS_X_Rev,26,17,653,"Sungai Sa'ua terletak di wilayah Kabupaten Nias Selatan, Sumatra Utara. Sungai Sa'ua melewati beberapa kampung. Sungai i"
+hybrid,hybrid_reranker,2,0,0.7838210463523865,IPS_BS_KLS_X_Rev,246,356,318,Jenis kegiatan: Tugas individu Bacalah artikel di bawah ini dengan cermat. - Kerjakan tugas dengan baik. - Presentasikan
+hybrid,hybrid_reranker,3,0,0.1252870261669159,Kelas X Sejarah BS press,63,73,289,"Kebudayaan ini berkembang di daerah Pacitan, Jawa Timur. Beberapa alat dari batu ditemukan di daerah ini. Seorang ahli, "
+hybrid,hybrid_reranker,4,0,0.07775852829217911,Sejarah-BS-KLS-X,82,92,449,**🖼️ Gambar/Diagram** **Deskripsi Visual:** Gambar ini menunjukkan sebuah acara tradisional di mana banyak orang berpart
+hybrid,hybrid_reranker,5,0,0.014934973791241646,Kelas X Seni Budaya BS Sem 1 press,109,139,237,"Elemen utama yang terlihat adalah berbagai ukuran dan bentuk alat musik bambu, yang mungkin digunakan untuk menciptakan "

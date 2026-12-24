@@ -1,0 +1,122 @@
+[
+  {
+    "id": "c40f3deb-b3ab-5548-b2af-805e98fcb6c6",
+    "text": "Dari penyelesaian Masalah 2.2 diperoleh sistem persamaan linear\n``\nDengan demikian, dapat didefinisikan sebagai berikut.\nSistem persamaan linear tiga variabel adalah suatu sistem persamaan linear dengan tiga variabel.\nPerhatikan persamaan linear\n``\n``\n``\nBentuk umum sistem persamaan linear dengan tiga variabel x , y , dan z adalah\n``\ndengan a 1 , a 2 , a 3 , b 1 , b 2 , b 3 , c 1 , c 2 , c 3 , d 1 , d 2 , d 3 , x , y , dan z ∈ R , dan a 1 , b 1 , dan c 1 tidak sekaligus ketiganya 0 dan a 2 , b 2 , dan c 2 tidak sekaligus ketiganya 0, dan a 3 , b 3 , dan c 3 tidak sekaligus ketiganya 0.\nx , y , dan z adalah variabel a 1 , a 2 , a 3 adalah koefisien variabel x .\nb 1 , b 2 , b 3 adalah koefisien variabel y .\nc 1 , c 2 , c 3 adalah koefisien variabel z .\nd 1 , d 2 , d 1 , d 1 adalah konstanta persamaan.",
+    "dense_score": 0.67076814,
+    "sparse_score": 0.0,
+    "payload": {
+      "page_content": "Dari penyelesaian Masalah 2.2 diperoleh sistem persamaan linear\n``\nDengan demikian, dapat didefinisikan sebagai berikut.\nSistem persamaan linear tiga variabel adalah suatu sistem persamaan linear dengan tiga variabel.\nPerhatikan persamaan linear\n``\n``\n``\nBentuk umum sistem persamaan linear dengan tiga variabel x , y , dan z adalah\n``\ndengan a 1 , a 2 , a 3 , b 1 , b 2 , b 3 , c 1 , c 2 , c 3 , d 1 , d 2 , d 3 , x , y , dan z ∈ R , dan a 1 , b 1 , dan c 1 tidak sekaligus ketiganya 0 dan a 2 , b 2 , dan c 2 tidak sekaligus ketiganya 0, dan a 3 , b 3 , dan c 3 tidak sekaligus ketiganya 0.\nx , y , dan z adalah variabel a 1 , a 2 , a 3 adalah koefisien variabel x .\nb 1 , b 2 , b 3 adalah koefisien variabel y .\nc 1 , c 2 , c 3 adalah koefisien variabel z .\nd 1 , d 2 , d 1 , d 1 adalah konstanta persamaan.",
+      "current_header": "Masalah 2.2",
+      "header_level": 5,
+      "page": 52,
+      "chapter": "BAB 2",
+      "section": "C. Materi Pembelajaran",
+      "subsection": "2.1  Menyusun dan Menemukan Konsep Sistem Persamaan Linear Tiga Variabel",
+      "source_file": "Kelas X Matematika BS press",
+      "mata_pelajaran": "Matematika",
+      "kelas": 10,
+      "strategy": "hybrid",
+      "char_start": 64274,
+      "char_end": 65138,
+      "chunk_index": 54,
+      "token_length": 321,
+      "char_length": 810
+    }
+  },
+  {
+    "id": "a23b8d97-4103-59e5-b902-bf66ec445599",
+    "text": "Setelah membahas materi persamaan dan pertidaksamaan linear satu variabel yang melibatkan konsep nilai mutlak, maka dapat diambil berbagai kesimpulan sebagai acuan untuk mendalami materi yang sama pada jenjang yang lebih tinggi dan mempelajari bahasan berikutnya. Beberapa rangkuman disajikan sebagai berikut.\n- Nilai mutlak dari sebuah bilangan real adalah tidak negatif. Hal ini sama dengan akar dari sebuah bilangan selalu positif atau nol. Misalnya x ∈ R , maka .\n``\n- Persamaan dan pertidaksamaan linear satu variabel dapat diperoleh dari persamaan atau fungsi nilai mutlak yang diberikan. Misalnya, jika diketahui | ax + b | = c , untuk a , b , c ∈ R , maka menurut definisi nilai mutlak diperoleh persamaan ax + b = c atau ax + b = -c. Hal ini berlaku juga untuk pertidaksamaan linear.\n- Penyelesaian pertidaksamaan | ax + b | ≤ c ada, jika c ≥ 0.\n- Penyelesaian persamaan nilai mutlak | ax + b | = c ada, jika c ≥ 0.\nKonsep persamaan dan pertidaksamaan nilai mutlak linear satu variabel telah ditemukan dan diterapkan dalam penyelesaian masalah kehidupan dan masalah matematika. Penguasaanmu terhadap berbagai konsep dan sifat-sifat persamaan dan pertidaksamaan linear adalah syarat perlu untuk mempelajari bahasan sistem persamaan linear dua variabel dan tiga variabel serta sistem pertidaksamaan linear dengan dua variabel. Kita akan menemukan konsep dan berbagai sifat sistem persamaan linear dua dan tiga variabel melalui penyelesaian masalah nyata yang sangat bermanfaat bagi dunia kerja dan kehidupan kita. Persamaan dan pertidaksamaan linear memiliki himpunan penyelesaian, demikian juga sistem persamaan dan pertidaksamaan linear.",
+    "dense_score": 0.6593715,
+    "sparse_score": 0.0,
+    "payload": {
+      "page_content": "Setelah membahas materi persamaan dan pertidaksamaan linear satu variabel yang melibatkan konsep nilai mutlak, maka dapat diambil berbagai kesimpulan sebagai acuan untuk mendalami materi yang sama pada jenjang yang lebih tinggi dan mempelajari bahasan berikutnya. Beberapa rangkuman disajikan sebagai berikut.\n- Nilai mutlak dari sebuah bilangan real adalah tidak negatif. Hal ini sama dengan akar dari sebuah bilangan selalu positif atau nol. Misalnya x ∈ R , maka .\n``\n- Persamaan dan pertidaksamaan linear satu variabel dapat diperoleh dari persamaan atau fungsi nilai mutlak yang diberikan. Misalnya, jika diketahui | ax + b | = c , untuk a , b , c ∈ R , maka menurut definisi nilai mutlak diperoleh persamaan ax + b = c atau ax + b = -c. Hal ini berlaku juga untuk pertidaksamaan linear.\n- Penyelesaian pertidaksamaan | ax + b | ≤ c ada, jika c ≥ 0.\n- Penyelesaian persamaan nilai mutlak | ax + b | = c ada, jika c ≥ 0.\nKonsep persamaan dan pertidaksamaan nilai mutlak linear satu variabel telah ditemukan dan diterapkan dalam penyelesaian masalah kehidupan dan masalah matematika. Penguasaanmu terhadap berbagai konsep dan sifat-sifat persamaan dan pertidaksamaan linear adalah syarat perlu untuk mempelajari bahasan sistem persamaan linear dua variabel dan tiga variabel serta sistem pertidaksamaan linear dengan dua variabel. Kita akan menemukan konsep dan berbagai sifat sistem persamaan linear dua dan tiga variabel melalui penyelesaian masalah nyata yang sangat bermanfaat bagi dunia kerja dan kehidupan kita. Persamaan dan pertidaksamaan linear memiliki himpunan penyelesaian, demikian juga sistem persamaan dan pertidaksamaan linear.",
+      "current_header": "Rangkuman",
+      "header_level": 4,
+      "page": 39,
+      "chapter": "BAB 1",
+      "section": "C. Materi Pembelajaran",
+      "subsection": "1.3  Pertidaksamaan Nilai Mutlak Linear Satu Variabel",
+      "source_file": "Kelas X Matematika BS press",
+      "mata_pelajaran": "Matematika",
+      "kelas": 10,
+      "strategy": "hybrid",
+      "char_start": 46771,
+      "char_end": 48485,
+      "chunk_index": 40,
+      "token_length": 490,
+      "char_length": 1646
+    }
+  },
+  {
+    "id": "f2f5b5af-f676-561c-90e7-958221078a90",
+    "text": "Setelah mengikuti pembelajaran ini siswa mampu:\n- 3.1 Mengintepretasi persamaan dan pertidaksamaan nilai mutlak dari bentuk linear satu variabel dengan persamaan dan pertidaksamaan linear Aljabar lainnya.\n- 4.1 Menyelesaikan masalah yang berkaitan dengan persamaan dan pertidaksamaan nilai mutlak dari bentuk linear satu variabel.\nMelalui pembelajaran materi persamaan dan pertidaksamaan nilai mutlak linear satu variabel, siswa memperoleh pengalaman belajar berikut.\n-  Mampu menghadapi permasalahan pada kasus linear dikehidupan sehari-hari.\n-  Mampu berpikir kreatif.\n-  Mampu berpikir kritis dalam mengamati permasalahan.\n-  Mengajak kerjasama tim dalam menemukan penyelesaian permasalahan.\n-  Mengajak untuk melakukan penelitian dasar dalam membangun konsep.\n-  Mengajak siswa untuk menerapkan matematika dalam kehidupan seharihari.\n-  Siswa mampu memodelkan permasalahan.",
+    "dense_score": 0.6452079,
+    "sparse_score": 0.0,
+    "payload": {
+      "page_content": "Setelah mengikuti pembelajaran ini siswa mampu:\n- 3.1 Mengintepretasi persamaan dan pertidaksamaan nilai mutlak dari bentuk linear satu variabel dengan persamaan dan pertidaksamaan linear Aljabar lainnya.\n- 4.1 Menyelesaikan masalah yang berkaitan dengan persamaan dan pertidaksamaan nilai mutlak dari bentuk linear satu variabel.\nMelalui pembelajaran materi persamaan dan pertidaksamaan nilai mutlak linear satu variabel, siswa memperoleh pengalaman belajar berikut.\n-  Mampu menghadapi permasalahan pada kasus linear dikehidupan sehari-hari.\n-  Mampu berpikir kreatif.\n-  Mampu berpikir kritis dalam mengamati permasalahan.\n-  Mengajak kerjasama tim dalam menemukan penyelesaian permasalahan.\n-  Mengajak untuk melakukan penelitian dasar dalam membangun konsep.\n-  Mengajak siswa untuk menerapkan matematika dalam kehidupan seharihari.\n-  Siswa mampu memodelkan permasalahan.",
+      "current_header": "Kompetensi Dasar",
+      "header_level": 3,
+      "page": 9,
+      "chapter": "BAB 1",
+      "section": "A. Kompetensi Dasar dan Pengalaman Belajar",
+      "subsection": "Kompetensi Dasar",
+      "source_file": "Kelas X Matematika BS press",
+      "mata_pelajaran": "Matematika",
+      "kelas": 10,
+      "strategy": "hybrid",
+      "char_start": 6528,
+      "char_end": 7439,
+      "chunk_index": 5,
+      "token_length": 294,
+      "char_length": 884
+    }
+  },
+  {
+    "id": "b5a45877-5230-56c9-b9f6-89d97549edb1",
+    "text": "**🖼️ Gambar/Diagram**\n**Deskripsi Visual:** Gambar ini menunjukkan persamaan matematika yang terdiri dari tiga variabel, yaitu 2x, y, dan 3z. Persamaan tersebut ditulis sebagai 2x + y + 3z = 2500. Variabel 2x, y, dan 3z masing-masing memiliki koefisien yang berbeda, yaitu 2, 1, dan 3. Persamaan ini menunjukkan bahwa jumlah dari tiga kali variabel x, variabel y, dan tiga kali variabel z harus sama dengan 2500. Variabel-variabel ini mungkin mewakili jumlah, tinggi, atau ukuran yang berbeda dalam konteks matematika atau ilmu pengetahuan.\n**📊 Tabel**\nTabel di atas berisi data tentang berat bola/benda yang dihitung dan diimbangi. Kolom pertama berisi nama bola/benda, kolom kedua berisi hasil perhitungan berat, kolom ketiga berisi hasil penimbangan berat, dan kolom keempat berisi kesesuaian hasil perhitungan dengan hasil penimbangan. Kolom terakhir berisi tanda tanya untuk menunjukkan apakah hasil perhitungan sesuai dengan hasil penimbangan atau tidak.\n- Gabungan persamaan linear (1), (2), dan (3) disebut sistem persamaan linear.\n- Perhatikan bahwa persamaan (3) hanya memiliki variabel x dan z , tetapi sistem persamaan linear pada no. 4 tetaplah dianggap sebagai sistem persamaan linear dengan tiga variabel. Bagaimana mengubah persamaan (1) dan (2) menjadi sebuah persamaan linear dengan dua variabel (juga x dan z )? Persamaan yang dihasilkan:\n(4)\n- Persamaan (3) dan (4) menghasilkan sistem persamaan linear dengan dua variabel. Selesaikan.\nx = · · ·\nz\n=\n· · ·\n- Substitusi nilai x dan z ke dalam persamaan (1) atau (2) untuk mendapatkan nilai y .\ny = · · ·\n- Periksalah, apakah hasil perhitunganmu sesuai dengan kenyataan.\nTimbanglah bola/benda satu per satu, dan tuliskan hasilnya pada tabel.\nNama Bola/\nBenda\nBerat (Hasil\nPerhitungan)\nBerat (Hasil\nPenimbangan)\nKesesuaian dengan\nHasil Perhitungan (Beri\nTanda\n✓\n)\nSesuai\nTidak Sesuai\n\n\n\n\n\n\n\nx\n+\ny\n+\nz\n=",
+    "dense_score": 0.63820255,
+    "sparse_score": 0.0,
+    "payload": {
+      "page_content": "**🖼️ Gambar/Diagram**\n**Deskripsi Visual:** Gambar ini menunjukkan persamaan matematika yang terdiri dari tiga variabel, yaitu 2x, y, dan 3z. Persamaan tersebut ditulis sebagai 2x + y + 3z = 2500. Variabel 2x, y, dan 3z masing-masing memiliki koefisien yang berbeda, yaitu 2, 1, dan 3. Persamaan ini menunjukkan bahwa jumlah dari tiga kali variabel x, variabel y, dan tiga kali variabel z harus sama dengan 2500. Variabel-variabel ini mungkin mewakili jumlah, tinggi, atau ukuran yang berbeda dalam konteks matematika atau ilmu pengetahuan.\n**📊 Tabel**\nTabel di atas berisi data tentang berat bola/benda yang dihitung dan diimbangi. Kolom pertama berisi nama bola/benda, kolom kedua berisi hasil perhitungan berat, kolom ketiga berisi hasil penimbangan berat, dan kolom keempat berisi kesesuaian hasil perhitungan dengan hasil penimbangan. Kolom terakhir berisi tanda tanya untuk menunjukkan apakah hasil perhitungan sesuai dengan hasil penimbangan atau tidak.\n- Gabungan persamaan linear (1), (2), dan (3) disebut sistem persamaan linear.\n- Perhatikan bahwa persamaan (3) hanya memiliki variabel x dan z , tetapi sistem persamaan linear pada no. 4 tetaplah dianggap sebagai sistem persamaan linear dengan tiga variabel. Bagaimana mengubah persamaan (1) dan (2) menjadi sebuah persamaan linear dengan dua variabel (juga x dan z )? Persamaan yang dihasilkan:\n(4)\n- Persamaan (3) dan (4) menghasilkan sistem persamaan linear dengan dua variabel. Selesaikan.\nx = · · ·\nz\n=\n· · ·\n- Substitusi nilai x dan z ke dalam persamaan (1) atau (2) untuk mendapatkan nilai y .\ny = · · ·\n- Periksalah, apakah hasil perhitunganmu sesuai dengan kenyataan.\nTimbanglah bola/benda satu per satu, dan tuliskan hasilnya pada tabel.\nNama Bola/\nBenda\nBerat (Hasil\nPerhitungan)\nBerat (Hasil\nPenimbangan)\nKesesuaian dengan\nHasil Perhitungan (Beri\nTanda\n✓\n)\nSesuai\nTidak Sesuai\n\n\n\n\n\n\n\nx\n+\ny\n+\nz\n=",
+      "current_header": "Bola/benda yang digunakan:",
+      "header_level": 5,
+      "page": 128,
+      "chapter": "A.  Sistem Persamaan Linear",
+      "section": "Bola/benda yang digunakan:",
+      "subsection": null,
+      "source_file": "Matematika_BS_KLS_X_Rev",
+      "mata_pelajaran": "Matematika",
+      "kelas": 10,
+      "strategy": "hybrid",
+      "char_start": 196298,
+      "char_end": 198393,
+      "chunk_index": 150,
+      "token_length": 631,
+      "char_length": 1876
+    }
+  },
+  {
+    "id": "fc995298-0854-542b-9b01-032dfbb37eca",
+    "text": "Bentuk umum sistem persamaan linear dengan tiga variabel x , y , dan z adalah\n``\ndengan a 1 , a 2 , a 3 , b 1 , b 2 , b 3 , c 1 , c 2 , c 3 , d 1 , d 2 , d 3 , x , y , dan z ∈ R , dan a 1 , b 1 , dan c 1 tidak ketiganya 0 dan a 2 , b 2 , dan c 2 tidak ketiganya 0 dan a 3 , b 3 , dan c 3 tidak ketiganya 0.\nEliminasi variabel x dari Persamaan (2.12) dan Persamaan (2.13) menjadi\n``",
+    "dense_score": 0.6319808,
+    "sparse_score": 0.0,
+    "payload": {
+      "page_content": "Bentuk umum sistem persamaan linear dengan tiga variabel x , y , dan z adalah\n``\ndengan a 1 , a 2 , a 3 , b 1 , b 2 , b 3 , c 1 , c 2 , c 3 , d 1 , d 2 , d 3 , x , y , dan z ∈ R , dan a 1 , b 1 , dan c 1 tidak ketiganya 0 dan a 2 , b 2 , dan c 2 tidak ketiganya 0 dan a 3 , b 3 , dan c 3 tidak ketiganya 0.\nEliminasi variabel x dari Persamaan (2.12) dan Persamaan (2.13) menjadi\n``",
+      "current_header": "Contoh 2.3",
+      "header_level": 5,
+      "page": 60,
+      "chapter": "BAB 2",
+      "section": "B. Soal Tantangan",
+      "subsection": "2.2  Penyelesaian Sistem Persamaan Linear Tiga Variabel",
+      "source_file": "Kelas X Matematika BS press",
+      "mata_pelajaran": "Matematika",
+      "kelas": 10,
+      "strategy": "hybrid",
+      "char_start": 73964,
+      "char_end": 74365,
+      "chunk_index": 63,
+      "token_length": 168,
+      "char_length": 381
+    }
+  }
+]

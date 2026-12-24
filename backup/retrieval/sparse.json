@@ -1,0 +1,122 @@
+[
+  {
+    "id": "103d762c-7e3c-50ef-b3b1-faee15fcd921",
+    "text": "Diketahui dua persamaan x = -2; y = 5; dan 2 x - 3 y -z = 8. Ketiga persamaan linear tersebut membentuk sistem persamaan linear tiga variabel, karena ketiga persamaan linear tersebut dapat dinyatakan dalam bentuk\n``\ndan variabel-variabelnya saling terkait.\nSelanjutnya perhatikan beberapa sistem persamaan linear tiga variabel (SPLTV) berikut.\n- Diberikan SPLTV 2 x + 3 y + 5 z = 0 dan 4 x + 6 y + 10 z = 0. Sistem persamaan linear ini memiliki lebih dari satu penyelesaian. Misalnya, (3, -2, 0), (-3, 2, 0), dan termasuk (0, 0, 0). Selain itu, kedua persamaan memiliki suku konstan nol dan grafik kedua persamaan adalah berimpit. Apabila penyelesaian suatu SPLTV tidak semuanya nol, maka SPLTV itu memiliki",
+    "dense_score": 0.0,
+    "sparse_score": 21.652544,
+    "payload": {
+      "page_content": "Diketahui dua persamaan x = -2; y = 5; dan 2 x - 3 y -z = 8. Ketiga persamaan linear tersebut membentuk sistem persamaan linear tiga variabel, karena ketiga persamaan linear tersebut dapat dinyatakan dalam bentuk\n``\ndan variabel-variabelnya saling terkait.\nSelanjutnya perhatikan beberapa sistem persamaan linear tiga variabel (SPLTV) berikut.\n- Diberikan SPLTV 2 x + 3 y + 5 z = 0 dan 4 x + 6 y + 10 z = 0. Sistem persamaan linear ini memiliki lebih dari satu penyelesaian. Misalnya, (3, -2, 0), (-3, 2, 0), dan termasuk (0, 0, 0). Selain itu, kedua persamaan memiliki suku konstan nol dan grafik kedua persamaan adalah berimpit. Apabila penyelesaian suatu SPLTV tidak semuanya nol, maka SPLTV itu memiliki",
+      "current_header": "Contoh 2.2",
+      "header_level": 4,
+      "page": 53,
+      "chapter": "BAB 2",
+      "section": "C. Materi Pembelajaran",
+      "subsection": "2.1  Menyusun dan Menemukan Konsep Sistem Persamaan Linear Tiga Variabel",
+      "source_file": "Kelas X Matematika BS press",
+      "mata_pelajaran": "Matematika",
+      "kelas": 10,
+      "strategy": "hybrid",
+      "char_start": 65824,
+      "char_end": 66561,
+      "chunk_index": 56,
+      "token_length": 250,
+      "char_length": 707
+    }
+  },
+  {
+    "id": "228a8905-0fc1-5938-aeb3-0104161c4ff6",
+    "text": "Perbedaan antara sistem persamaan linear dua variabel (SPLDV) dengan sistem persamaan linear tiga variabel (SPLTV) terletak pada banyak persamaan dan variabel yang digunakan. Oleh karena itu, penentuan himpunan penyelesaian SPLTV dilakukan dengan cara atau metode yang sama dengan penentuan penyelesaian SPLDV, kecuali dengan metode grafik.\nUmumnya penyelesaian sistem persamaan linear tiga variabel diselesaikan dengan metode eliminasi dan substitusi. Berikut akan disajikan contoh menyelesaikan sistem persamaan linear tiga variabel dengan metode campuran eliminasi dan substitusi.",
+    "dense_score": 0.0,
+    "sparse_score": 20.79859,
+    "payload": {
+      "page_content": "Perbedaan antara sistem persamaan linear dua variabel (SPLDV) dengan sistem persamaan linear tiga variabel (SPLTV) terletak pada banyak persamaan dan variabel yang digunakan. Oleh karena itu, penentuan himpunan penyelesaian SPLTV dilakukan dengan cara atau metode yang sama dengan penentuan penyelesaian SPLDV, kecuali dengan metode grafik.\nUmumnya penyelesaian sistem persamaan linear tiga variabel diselesaikan dengan metode eliminasi dan substitusi. Berikut akan disajikan contoh menyelesaikan sistem persamaan linear tiga variabel dengan metode campuran eliminasi dan substitusi.",
+      "current_header": "2.2  Penyelesaian Sistem Persamaan Linear Tiga Variabel",
+      "header_level": 3,
+      "page": 58,
+      "chapter": "BAB 2",
+      "section": "B. Soal Tantangan",
+      "subsection": "2.2  Penyelesaian Sistem Persamaan Linear Tiga Variabel",
+      "source_file": "Kelas X Matematika BS press",
+      "mata_pelajaran": "Matematika",
+      "kelas": 10,
+      "strategy": "hybrid",
+      "char_start": 71619,
+      "char_end": 72205,
+      "chunk_index": 61,
+      "token_length": 159,
+      "char_length": 583
+    }
+  },
+  {
+    "id": "3a8f0c40-bdda-5bc6-967f-1f51d2b49f2b",
+    "text": "Persamaan dan sistem persamaan linear dua variabel sudah kamu pelajari saat duduk di SMP . Saat ini kita akan perdalam kajian, pemahaman, dan jangkauan pemikiran tentang konsep sistem persamaan linear dari apa yang kamu sudah pelajari sebelumnya. Pola pikir dan cara belajar yang dituntut dalam mempelajari materi ini adalah upayamu untuk menemukan ide-ide, berpikir kritis dan kreatif dalam mencari strategi penyelesaian masalah dan mengungkapkannya, serta berdiskusi dengan teman, mengajukan pertanyaan kepada guru dan teman kelompok.\nBanyak permasalahan dalam kehidupan nyata yang menyatu dengan fakta dan lingkungan budaya kita terkait dengan sistem persamaan linear. Permasalahan-permasalahan tersebut akan menjadi bahan inspirasi menyusun model-model matematika yang ditemukan dari proses penyelesaiannya. Model matematika tersebut, akan dijadikan bahan abstraksi untuk membangun konsep sistem persamaan linear dan konsep sistem persamaan linear tiga variabel.",
+    "dense_score": 0.0,
+    "sparse_score": 18.813843,
+    "payload": {
+      "page_content": "Persamaan dan sistem persamaan linear dua variabel sudah kamu pelajari saat duduk di SMP . Saat ini kita akan perdalam kajian, pemahaman, dan jangkauan pemikiran tentang konsep sistem persamaan linear dari apa yang kamu sudah pelajari sebelumnya. Pola pikir dan cara belajar yang dituntut dalam mempelajari materi ini adalah upayamu untuk menemukan ide-ide, berpikir kritis dan kreatif dalam mencari strategi penyelesaian masalah dan mengungkapkannya, serta berdiskusi dengan teman, mengajukan pertanyaan kepada guru dan teman kelompok.\nBanyak permasalahan dalam kehidupan nyata yang menyatu dengan fakta dan lingkungan budaya kita terkait dengan sistem persamaan linear. Permasalahan-permasalahan tersebut akan menjadi bahan inspirasi menyusun model-model matematika yang ditemukan dari proses penyelesaiannya. Model matematika tersebut, akan dijadikan bahan abstraksi untuk membangun konsep sistem persamaan linear dan konsep sistem persamaan linear tiga variabel.",
+      "current_header": "2.1  Menyusun dan Menemukan Konsep Sistem Persamaan Linear Tiga Variabel",
+      "header_level": 3,
+      "page": 43,
+      "chapter": "BAB 2",
+      "section": "C. Materi Pembelajaran",
+      "subsection": "2.1  Menyusun dan Menemukan Konsep Sistem Persamaan Linear Tiga Variabel",
+      "source_file": "Kelas X Matematika BS press",
+      "mata_pelajaran": "Matematika",
+      "kelas": 10,
+      "strategy": "hybrid",
+      "char_start": 50930,
+      "char_end": 51956,
+      "chunk_index": 43,
+      "token_length": 263,
+      "char_length": 966
+    }
+  },
+  {
+    "id": "daa5835a-aa64-5d51-9323-ea90b33421c5",
+    "text": "Bedakan dengan sistem persamaan linear yang memiliki satu solusi . Hanya ada satu pasangan nilai yang menyebabkan persamaan linear bernilai benar.\n``\nPrinsip yang sama dapat diterapkan pada sistem persamaan linear dengan tiga (atau lebih) variabel. Lakukan eliminasi dan perhatikan apa yang kamu dapatkan. Tentukan banyaknya solusi berdasarkan hasil eliminasi.\nAyo kerjakan soal-soal berikut bersama teman-temanmu.\n- Asep memiliki beberapa jenis tongkat untuk olahraga: tongkat kasti, tongkat hoki, dan tongkat bisbol. Asep menjajarkan 3 tongkat kasti, 2 tongkat hoki, dan 1 tongkat bisbol dan panjangnya 455 cm. Asep menjajarkan sebuah tongkat kasti, 3 tongkat ukuran hoki, dan 2 tongkat bisbol dan panjangnya 545 cm. Asep juga mengamati bahwa 2 tongkat kasti sama panjang dengan tongkat bisbol.\n- Tuliskan pengukuran pertama ke dalam persamaan matematika.\n- Tuliskan hasil pengukuran kedua dan ketiga ke dalam persamaan matematika juga untuk menghasilkan sistem persamaan.\n- Apakah sistem persamaan itu sebuah sistem persamaan linear? Bagaimana kamu tahu?\n- Selesaikan sistem persamaan tersebut.\n- Ada berapa solusi yang ada?\n- Berapakah panjang tiap jenis tongkat?",
+    "dense_score": 0.0,
+    "sparse_score": 18.59862,
+    "payload": {
+      "page_content": "Bedakan dengan sistem persamaan linear yang memiliki satu solusi . Hanya ada satu pasangan nilai yang menyebabkan persamaan linear bernilai benar.\n``\nPrinsip yang sama dapat diterapkan pada sistem persamaan linear dengan tiga (atau lebih) variabel. Lakukan eliminasi dan perhatikan apa yang kamu dapatkan. Tentukan banyaknya solusi berdasarkan hasil eliminasi.\nAyo kerjakan soal-soal berikut bersama teman-temanmu.\n- Asep memiliki beberapa jenis tongkat untuk olahraga: tongkat kasti, tongkat hoki, dan tongkat bisbol. Asep menjajarkan 3 tongkat kasti, 2 tongkat hoki, dan 1 tongkat bisbol dan panjangnya 455 cm. Asep menjajarkan sebuah tongkat kasti, 3 tongkat ukuran hoki, dan 2 tongkat bisbol dan panjangnya 545 cm. Asep juga mengamati bahwa 2 tongkat kasti sama panjang dengan tongkat bisbol.\n- Tuliskan pengukuran pertama ke dalam persamaan matematika.\n- Tuliskan hasil pengukuran kedua dan ketiga ke dalam persamaan matematika juga untuk menghasilkan sistem persamaan.\n- Apakah sistem persamaan itu sebuah sistem persamaan linear? Bagaimana kamu tahu?\n- Selesaikan sistem persamaan tersebut.\n- Ada berapa solusi yang ada?\n- Berapakah panjang tiap jenis tongkat?",
+      "current_header": "Tabel 4.1 menunjukkan contoh sistem persamaan linear untuk setiap jenis solusi, dengan grafik masing-masing.",
+      "header_level": 5,
+      "page": 132,
+      "chapter": "A.  Sistem Persamaan Linear",
+      "section": "Tabel 4.1 menunjukkan contoh sistem persamaan linear untuk setiap jenis solusi, dengan grafik masing-masing.",
+      "subsection": null,
+      "source_file": "Matematika_BS_KLS_X_Rev",
+      "mata_pelajaran": "Matematika",
+      "kelas": 10,
+      "strategy": "hybrid",
+      "char_start": 203080,
+      "char_end": 204251,
+      "chunk_index": 154,
+      "token_length": 335,
+      "char_length": 1167
+    }
+  },
+  {
+    "id": "14d30142-dbce-56a5-991a-9770c4f7da2e",
+    "text": "Apakah persamaan-persamaan berikut ini membentuk sistem persamaan linear tiga variabel? Berikan alasan atas jawabanmu.\n``\n- x - 2 y + 3 z = 0 dan y = 1 dan x + 5 z = 8\n- Diketahui tiga buah persamaan\n``\n- Apakah termasuk sistem persamaan linear tiga variabel? Berikan alasanmu.\n- Dapatkah kamu membentuk sistem persamaan linear dari ketiga persamaan tersebut?\n- Keliling suatu segitiga adalah 19 cm. Jika panjang sisi terpanjang adalah dua kali panjang sisi terpendek dan kurang 3 cm dari jumlah sisi lainnya. Tentukan panjang setiap sisi-sisi segitiga tersebut.\n- Harga tiket suatu pertunjukkan adalah Rp60.000,00 untuk dewasa, Rp35.000,00 untuk pelajar, dan Rp25.000,00 untuk anak di bawah 12 tahun. Pada pertunjukkan seni dan budaya telah terjual 278 tiket dengan total penerimaan Rp130.000.000,00. Jika banyak tiket untuk dewasa yang telah terjual 10 tiket lebih sedikit dari dua kali banyak tiket pelajar yang terjual. Hitung banyak tiket yang terjual untuk masing-masing tiket.\n- Seekor ikan mas memiliki ekor yang panjangnya sama dengan panjang kepalanya ditambah tiga perlima panjang tubuhnya. Panjang tubuhnya tiga perlima dari panjang keseluruhan ikan. Jika panjang kepala ikan mas adalah 5 cm, berapa panjang keseluruhan ikan tersebut?",
+    "dense_score": 0.0,
+    "sparse_score": 18.267982,
+    "payload": {
+      "page_content": "Apakah persamaan-persamaan berikut ini membentuk sistem persamaan linear tiga variabel? Berikan alasan atas jawabanmu.\n``\n- x - 2 y + 3 z = 0 dan y = 1 dan x + 5 z = 8\n- Diketahui tiga buah persamaan\n``\n- Apakah termasuk sistem persamaan linear tiga variabel? Berikan alasanmu.\n- Dapatkah kamu membentuk sistem persamaan linear dari ketiga persamaan tersebut?\n- Keliling suatu segitiga adalah 19 cm. Jika panjang sisi terpanjang adalah dua kali panjang sisi terpendek dan kurang 3 cm dari jumlah sisi lainnya. Tentukan panjang setiap sisi-sisi segitiga tersebut.\n- Harga tiket suatu pertunjukkan adalah Rp60.000,00 untuk dewasa, Rp35.000,00 untuk pelajar, dan Rp25.000,00 untuk anak di bawah 12 tahun. Pada pertunjukkan seni dan budaya telah terjual 278 tiket dengan total penerimaan Rp130.000.000,00. Jika banyak tiket untuk dewasa yang telah terjual 10 tiket lebih sedikit dari dua kali banyak tiket pelajar yang terjual. Hitung banyak tiket yang terjual untuk masing-masing tiket.\n- Seekor ikan mas memiliki ekor yang panjangnya sama dengan panjang kepalanya ditambah tiga perlima panjang tubuhnya. Panjang tubuhnya tiga perlima dari panjang keseluruhan ikan. Jika panjang kepala ikan mas adalah 5 cm, berapa panjang keseluruhan ikan tersebut?",
+      "current_header": "A. Jawab soal-soal berikut dengan tepat.",
+      "header_level": 2,
+      "page": 55,
+      "chapter": "BAB 2",
+      "section": "A. Jawab soal-soal berikut dengan tepat.",
+      "subsection": null,
+      "source_file": "Kelas X Matematika BS press",
+      "mata_pelajaran": "Matematika",
+      "kelas": 10,
+      "strategy": "hybrid",
+      "char_start": 67648,
+      "char_end": 68923,
+      "chunk_index": 58,
+      "token_length": 385,
+      "char_length": 1246
+    }
+  }
+]

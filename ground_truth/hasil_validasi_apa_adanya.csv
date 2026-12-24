@@ -1,0 +1,7 @@
+﻿perbandingan,n,agreement,kappa,interpretasi,precision,recall,f1,TP,TN,FP,FN
+Guru vs mahasiswa,34,0.9118,0.8235,almost perfect,0.9412,0.8889,0.9143,16,15,1,2
+Guru vs ground truth awal,34,0.9412,0.8824,almost perfect,0.9412,0.9412,0.9412,16,16,1,1
+Mahasiswa vs ground truth awal,34,0.9706,0.9412,almost perfect,0.9444,1.0,0.9714,17,16,1,0
+LLM vs guru,34,0.9412,0.8824,almost perfect,0.9412,0.9412,0.9412,16,16,1,1
+LLM vs mahasiswa,34,0.9706,0.9412,almost perfect,1.0,0.9444,0.9714,17,16,0,1
+LLM vs ground truth awal,34,1.0,1.0,almost perfect,1.0,1.0,1.0,17,17,0,0

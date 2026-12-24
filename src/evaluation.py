@@ -252,6 +252,59 @@ def run_full_evaluation(
         print(f"[evaluation] Disimpan: {PER_QUERY_PATH.name}, {AGGREGATE_PATH.name}, {COVERAGE_PATH.name}")
     return agg
 
+CANDIDATE_RECALL_PATH = config.EVAL_DIR / "candidate_recall.csv"
+CANDIDATE_RECALL_PER_QUERY_PATH = config.EVAL_DIR / "candidate_recall_per_query.csv"
+
+
+def run_candidate_recall(
+    queries: Optional[List[Dict[str, Any]]] = None,
+    strategies: Optional[Sequence[str]] = None,
+    base_methods: Sequence[str] = ("sparse", "dense", "hybrid"),
+    retrieve_k: int = config.RETRIEVE_K_DEFAULT,
+    save: bool = True,
+    client=None,
+) -> pd.DataFrame:
+    """Seberapa lengkap ke-`retrieve_k` (=20) kandidat SEBELUM reranker?
+
+    Untuk tiap chunking x metode dasar (sparse/dense/hybrid): HitRate@20 dan Recall@20 dari kandidat tahap pertama.
+    Ini batas atas reranker: reranker hanya menyusun ulang ke-20 kandidat itu, jadi HitRate@5 setelah reranking
+    tidak bisa melebihi HitRate@20. Dibandingkan juga dengan HitRate@5 / Recall@5 tanpa reranker,
+    selisihnya = chunk relevan di peringkat 6-20 yang berpeluang dinaikkan reranker.
+    Variasi *_reranker memakai kandidat yang sama dgn metode dasarnya, jadi tidak dihitung ulang.
+    """
+    import groundtruth
+    import retrieval
+
+    queries = queries if queries is not None else groundtruth.load_queries(strict=True)
+    strategies = list(strategies or config.CHUNKING_STRATEGIES)
+    rows = []
+    for st in strategies:
+        relevance = build_relevance_map(st, queries)
+        for m in base_methods:
+            print(f"[candidate_recall] -> {st} x {m} (depth {retrieve_k})")
+            for q in queries:
+                res = retrieval.retrieve(config.COLLECTIONS[st], q["query"], m, top_k=retrieve_k, retrieve_k=retrieve_k, client=client)
+                retrieved = [_key(r) for r in res]
+                rel = relevance[q["query_id"]]
+                rows.append({
+                    "chunking": st, "retrieval": m, "query_id": q["query_id"], "query_type": q["query_type"],
+                    "n_relevant": len(rel),
+                    f"hit@{retrieve_k}": hit_at_k(rel, retrieved, retrieve_k),
+                    f"recall@{retrieve_k}": recall_at_k(rel, retrieved, retrieve_k),
+                    "hit@5": hit_at_k(rel, retrieved, 5),
+                    "recall@5": recall_at_k(rel, retrieved, 5),
+                })
+    per_query = pd.DataFrame(rows)
+    cols = [f"hit@{retrieve_k}", f"recall@{retrieve_k}", "hit@5", "recall@5"]
+    agg = per_query.groupby(["chunking", "retrieval"], sort=False)[cols].mean().reset_index()
+    agg["tambahan_hit_dari_peringkat_6_ke_depth"] = agg[f"hit@{retrieve_k}"] - agg["hit@5"]
+    agg["n_queries"] = per_query.groupby(["chunking", "retrieval"], sort=False).size().values
+    if save:
+        per_query.to_csv(CANDIDATE_RECALL_PER_QUERY_PATH, index=False)
+        agg.to_csv(CANDIDATE_RECALL_PATH, index=False)
+        print(f"[candidate_recall] Disimpan: {CANDIDATE_RECALL_PATH.name}, {CANDIDATE_RECALL_PER_QUERY_PATH.name}")
+    print(agg.to_string(index=False, float_format=lambda v: f"{v:.3f}"))
+    return agg
 
 def load_per_query(path: Path = PER_QUERY_PATH) -> pd.DataFrame:
     if not Path(path).exists():

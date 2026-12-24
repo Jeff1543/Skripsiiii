@@ -322,8 +322,25 @@ def ingest_chunks(
     print(f"[ingestion] Selesai upsert {total} points ke collection '{collection_name}'")
     return total
 
+def _count_chunks(chunks_dir: Path) -> int:
+    """Jumlah chunk di folder jsonl (dibaca saja, tanpa memuat model)."""
+    total = 0
+    for f in chunks_dir.glob("*.jsonl"):
+        with open(f, encoding="utf-8") as fh:
+            total += sum(1 for line in fh if line.strip())
+    return total
 
-def ingest_strategy(strategy: str, recreate: bool = True, client=None) -> int:
+def ingest_strategy(strategy: str, recreate: bool = True, client=None, reuse: bool = True) -> int:
+    """Ingest satu strategi ke Qdrant.
+
+    reuse=True (default): kalau collection sudah ada dan berisi data, TIDAK dihapus.
+      - jumlah titik >= jumlah chunk  -> dilewati (hanya dibaca; model tidak dimuat).
+      - jumlah titik <  jumlah chunk  -> hanya chunk yang belum ada yang di-embed dan ditambahkan.
+      `recreate` diabaikan selama reuse=True.
+    reuse=False: perilaku lama -- `recreate=True` menghapus collection lalu mengisi ulang dari nol.
+
+    Return: jumlah titik yang ditulis pada panggilan ini; kalau dilewati, jumlah titik yang sudah ada.
+    """
     if strategy not in config.COLLECTIONS:
         raise ValueError(f"Strategi tidak dikenal: {strategy}")
 
@@ -337,14 +354,29 @@ def ingest_strategy(strategy: str, recreate: bool = True, client=None) -> int:
         )
 
     client = client or get_qdrant_client(collection_name)
+
+    if reuse:
+        existing = 0
+        if client.collection_exists(collection_name):
+            existing = int(client.count(collection_name, exact=True).count)
+        if existing:
+            n_chunks = _count_chunks(chunks_dir)
+            if existing >= n_chunks:
+                print(f"[ingestion] '{collection_name}' sudah berisi {existing} titik (chunk: {n_chunks}) "
+                      f"-> dilewati, tidak ditulis ulang. Pakai reuse=False untuk mengisi ulang.")
+                return existing
+            print(f"[ingestion] '{collection_name}' baru berisi {existing} dari {n_chunks} chunk "
+                  f"-> hanya menambahkan yang belum ada.")
+            return ingest_chunks(client, collection_name, chunks_dir)       # resume: collection tidak dihapus
+
     create_collection(client, collection_name, recreate=recreate)
     return ingest_chunks(client, collection_name, chunks_dir)
 
 
-def ingest_all(recreate: bool = True) -> Dict[str, int]:
+def ingest_all(recreate: bool = True, reuse: bool = True) -> Dict[str, int]:
     summary = {}
     for strategy in config.CHUNKING_STRATEGIES:                  # client dipilih per strategi (bisa beda cluster)
-        summary[strategy] = ingest_strategy(strategy, recreate=recreate)
+        summary[strategy] = ingest_strategy(strategy, recreate=recreate, reuse=reuse)
     return summary
 
 

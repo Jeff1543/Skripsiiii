@@ -19,14 +19,14 @@
     "source_file": "Bahasa_Indonesia_BS_KLS_X_Rev",
     "mata_pelajaran": "Bahasa Indonesia",
     "query_type": "fakta",
-    "query": "Bagaimana standar mutu produk alat tulis kantor yang dihasilkan oleh perusahaan pada teks deskripsi tersebut?",
+    "query": "Jaminan kualitas dan standar mutu apa yang diklaim perusahaan untuk produk alat tulis kantornya dalam teks deskripsi perusahaan?",
     "evidence_texts": [
       "Kepuasan konsumen menjadi prioritas kami. Produk alat tulis kantor yang kami hasilkan memiliki jaminan kualitas yang tepercaya dengan standar  mutu  internasional,  aman,  dan  harga  yang  bersaing.  Sebagai bukti kepuasan konsumen, banyak lembaga, instansi, perusahaan, dan konsumen swasta lainnya yang bekerja sama dan menjadi pelanggan produk  kami.  Selain  itu,  perusahaan  kami  juga  selalu  berinovasi menghadirkan  produk-produk  terbaru  dan  beragam  melalui  hasil riset dan survei mengenai produk-produk yang diinginkan konsumen."
     ],
     "context": "B. Menilai Informasi dan Membandingkan Isi Teks > Teks 1: Deskripsi Perusahaan",
     "page": 151,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -419,7 +419,7 @@
     "source_file": "IPS_BS_KLS_X_Rev",
     "mata_pelajaran": "IPS",
     "query_type": "konteks_luas",
-    "query": "Bagaimana penerapan pendekatan sinkronis dalam ilmu sejarah dan perbedaannya dengan titik tekan pada ilmu-ilmu sosial lainnya?",
+    "query": "Bagaimana sifat sinkronis diterapkan dalam studi sejarah, contohnya pada Prasasti Telaga Batu, dan apa perbedaan penekanan antara sejarah dan ilmu sosial lain?",
     "evidence_texts": [
       "Sejarah  juga  bersifat  sinkronis,  artinya  sejarah  juga  mempelajari  gejalagejala  yang  meluas  dalam  ruang  tetapi  dalam  waktu  yang  terbatas.  Coba perhatikan kembali gambar di halaman 42. Penelitian Selo Soemardjan berjudul Perubahan Sosial di Yogyakarta menekankan sifat sinkronis yaitu perubahan sosial  yang  terjadi  di  Yogyakarta  dan  tidak  terdapat  rentang  waktu.  Secara etimologis,  kata  'sinkronis'  berasal  dari  bahasa  Yunani synchronous yang berarti 'terjadi secara bersamaan'. Ilmu sejarah selain memanjang dalam waktu sekaligus melebar dalam ruang. Sinkronis dalam ilmu sejarah merujuk pada ruang  sebagai  tempat  terjadinya  peristiwa  dengan  menjelaskan  situasi  dan kondisi (konteks) suatu masyarakat, sebab-akibat dan korelasi (pola hubungan) atas suatu peristiwa. Situasi dan kondisi yang dimaksud dapat berupa kondisi ekonomi, kegiatan ekonomi, maupun konteks geograis dan budaya. Perhati kan artikel berikut, agar kamu memahami sejarah sebagai ilmu yang juga sinkronis!",
       "Prasasti Telaga Batu merupakan salah satu sumber sejarah untuk mempelajari kondisi masyarakat Sriwijaya.  Prasasti  yang  ditemukan  di  Telaga  Batu Kota Palembang pada 1935 ini ditulis dalam aksara Pallawa akhir dan bahasa Melayu kuno serta terdapat  beberapa  kata  dalam  bahasa  Sanskerta. Prasasti tersebut menjelaskan tingkatan sosial dan jabatan dalam  Kadatuan  Sriwijaya seperti datu, putra  datu  atau  yuwaraja  (putra  mahkota),  hakim (dandanayaka), jaksa, kapten bahari, perajin, tukang cuci,  hingga  hamba  datu.  Melalui  informasi  dari Prasasti Telaga Batu kita dapat mengetahui pelapisan sosial masyarakat pada Kadatuan Sriwijaya.",
@@ -589,14 +589,14 @@
     "source_file": "Islam-BS-KLS-X",
     "mata_pelajaran": "Pendidikan Agama Islam",
     "query_type": "definisi",
-    "query": "Apakah salah satu faktor pemicu yang dapat memunculkan kemarahan seseorang dalam interaksi sosial sehari-hari?",
+    "query": "Apa salah satu faktor psikis yang dapat memicu kemarahan seseorang dalam interaksi sosial sehari-hari?",
     "evidence_texts": [
       "Ucapan  yang  berupa  celaan,  hinaan,  umpatan  atau  perkataan  yang menyesakkan dada kepada orang lain, adalah salah satu pemicu munculnya kemarahan seseorang. Apabila kita tidak mampu mengendalikan perkataan kita kepada orang lain, maka hal tersebut bisa saja menjadikan orang lain tersinggung, kemudian memicu terjadinya kemarahan dan pertengkaran yang akan merugikan."
     ],
     "context": "D. Kisah Inspirasi > 3. Reaksi hormon kelamin > b. Faktor Psikis (Rohaniah)",
     "page": 228,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -652,14 +652,14 @@
     "source_file": "Katolik-BS-KLS-X",
     "mata_pelajaran": "Pendidikan Agama Katolik",
     "query_type": "fakta",
-    "query": "Melalui metode apa saja kita dapat mencari informasi mengenai kepercayaan masyarakat terhadap kehidupan sesudah kematian dalam upacara peringatan arwah?",
+    "query": "Informasi apa saja yang perlu dicari untuk memahami kepercayaan masyarakat tentang kehidupan sesudah kematian dalam upacara peringatan arwah?",
     "evidence_texts": [
       "Agar  kita  bisa  memahami  kepercayaan  masyarakat  akan  adanya  kehidupan sesudah mati, sebaiknya kalian mencari sendiri informasi tentang: Nama upacara dan artinya, jalannya upacara, bahan-bahan yang diperlukan dan makna dibalik bahanbahan yang digunakan, pemimpin upacara, tempat upacara dilaksanakan, sejauhmana upacara  tersebut  memperlihatkan  kepercayaan  tentang  adanya  kehidupan  sesudah mati. Kita bisa mencari informasi tersebut melalui wawancara dengan tokoh adat, adat mencarinya dalam internet."
     ],
     "context": "C. Kebangkitan dan Kenaikan Yesus ke Surga > Memahami Paham Masyarakat tentang Kehidupan Sesudah Kematian Sejauh Terungkap dalam Upacara Peringatan Arwah",
     "page": 173,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -697,14 +697,14 @@
     "source_file": "Katolik-BS-KLS-X",
     "mata_pelajaran": "Pendidikan Agama Katolik",
     "query_type": "definisi",
-    "query": "Dalam kesempatan apa saja lagu rohani tertentu sering dinyanyikan oleh Umat Katolik?",
+    "query": "Dalam kesempatan apa saja umat Katolik sering menyanyikan lagu rohani yang dibahas pada materi Roh Kudus?",
     "evidence_texts": [
       "Lagu  yang  baru  saja  dinyanyikan  merupakan  lagu  yang  sering  dinyayikan  Umat Katolik dalam beberapa kesempatan, antara lain: saat upacara pembaptisan, peringatan Pentakosta, penerimaan sakramen penguatan, dan sebagainya.  Coba simak baik-baik tiap baitnya, lalu jawab pertanyaan berikut:"
     ],
     "context": "A. Peran Roh Kudus > Berbagai Sebutan untuk Roh Kudus Beserta Perannya serta Pengalaman Merasakan Kehadiran Roh Kudus",
     "page": 196,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -944,14 +944,14 @@
     "source_file": "Kelas 10 Islam BS press",
     "mata_pelajaran": "Pendidikan Agama Islam",
     "query_type": "bagian_tertentu",
-    "query": "Dalam pembahasan bagian Cermati gambar dan wacana berikut, apa saja hal yang tidak diketahui oleh pengembara ketika ia terbangun di tengah hutan?",
+    "query": "Apa saja hal yang tidak diketahui oleh seorang pengembara yang terbangun dari keadaan tidak sadar di tengah hutan?",
     "evidence_texts": [
       "Alkisah, terdapatlah seorang pengembara yang terbangun dari keadaan idak sadar dan mendapai dirinya di tengah hutan. Dia idak tahu di mana ia berada, dari mana dia berasal, siapa dia, dan untuk apa dia ada di hutan itu. Namun yang dia tahu adalah bahwa dia berada di sebuah hutan belantara, dikelilingi semak belukar  lebat,  pepohonan,  binatang  liar,  dan  tanpa  ada  seorang  manusia  pun untuk  tempat  bertanya.  Di  sekitar  tempat  dirinya  terbangun, idak  dia  temukan apa pun yang dapat mengingatkan dirinya akan asal-usulnya, dan kenapa dia ada di tempat itu."
     ],
     "context": "B. Releksi > Cermai gambar dan wacana berikut.",
     "page": 53,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -1268,14 +1268,14 @@
     "source_file": "Kelas 10 Kristen BS press",
     "mata_pelajaran": "Pendidikan Agama Kristen",
     "query_type": "bagian_tertentu",
-    "query": "Dalam pembahasan bagian A. Pengantar pada halaman 80, siapakah pencipta kesaksian luar biasa berjudul 'Setia-Mu, Tuhanku, Tiada Bertara'?",
+    "query": "Dalam bagian Pengantar, siapakah pencipta kesaksian luar biasa berjudul 'Setia-Mu, Tuhanku, Tiada Bertara'?",
     "evidence_texts": [
       "'Setia-Mu, Tuhanku, Tiada Bertara' adalah kesaksian yang luar biasa yang dibuat oleh Thomas Chisholm tentang kehidupannya hari lepas hari bersama Yesus. Pendeta Chisholm selalu percaya bahwa Bapanya yang di surga terus memelihara dan menyediakan segala kebutuhannya sehari-hari. Sebelum ia meninggal dunia pada tahun 1960, ia menulis kesaksian pribadinya yang luar biasa ini:"
     ],
     "context": "A. Pengantar",
     "page": 80,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -1300,14 +1300,14 @@
     "source_file": "Kelas X Bahasa Indonesia BS press",
     "mata_pelajaran": "Bahasa Indonesia",
     "query_type": "fakta",
-    "query": "Di bagian mana para siswa harus menempelkan hasil kerja dari kegiatan 1 dan kegiatan 2 setelah mendapat izin dari guru?",
+    "query": "Pada kegiatan menciptakan kembali teks anekdot, di bagian mana hasil kerja kegiatan 1 dan kegiatan 2 harus ditempelkan setelah mendapat izin guru?",
     "evidence_texts": [
       "Setelah  selesai  dan  mendapatkan  izin  dari  guru,  tempelkan  hasil kerjamu pada kegiatan 1 dan kegiatan 2 di papan tulis kelas atau di bagian lain  yang  memungkinkan.  Lakukan  saling  baca  karya  dan  bersikaplah terbuka untuk menerima masukan dari teman-temanmu."
     ],
     "context": "D. Menciptakan Kembali Teks Anekdot dengan Memerhatikan Struktur dan Kebahasaan > Judul anekdot:",
     "page": 105,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -1315,14 +1315,14 @@
     "source_file": "Kelas X Bahasa Indonesia BS press",
     "mata_pelajaran": "Bahasa Indonesia",
     "query_type": "fakta",
-    "query": "Kapan dan di mana tokoh Liliana Muliastuti, M.Pd. dilahirkan?",
+    "query": "Kapan dan di mana Liliana Muliastuti, M.Pd., penulis buku yang diulas, dilahirkan?",
     "evidence_texts": [
       "Liliana Muliastuti, M.Pd. lahir di Jakarta, 29 Mei 1968. Pada 2001-2002, Liliana menjadi dosen tamu (dosen asing) yang mengajar Bahasa Indonesia pada salah satu perguruan tinggi swasta di Busan, Korea Selatan. Dia aktif menjadi pembicara pada forum seminar nasional dan internasional yang berhubungan dengan BIPA. Dia juga menjadi instruktur pada pelatihan pengajaran BIPA yang diselenggarakan lembaga-lembaga seperti  SEAMEO QITEP IN LANGUAGE, Badan Pengembangan dan Pembinaan Bahasa, Universitas Indonesia, UNIKA Atmajaya Jakarta, STBA LIA Jakarta, Universitas Ahmad Dahlan Yogyakarta, dan Universitas Al Azhar Indonesia. Keinginannya mempromosikan Bahasa Indonesia mengantarnya mengunjungi beberapa universitas di Uzbekistan, tahun 2012 dan 2014."
     ],
     "context": "E. Menyusun Ulasan dari Buku yang Dibaca > Informasi Lain dari Penulis:",
     "page": 295,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -1330,14 +1330,14 @@
     "source_file": "Kelas X Bahasa Indonesia BS press",
     "mata_pelajaran": "Bahasa Indonesia",
     "query_type": "definisi",
-    "query": "Apa dampak kehadiran tokoh Darko terhadap suasana di kampung dalam kutipan tersebut?",
+    "query": "Apa dampak kehadiran tokoh Darko terhadap suasana kampung para buruh tani dalam kutipan cerpen?",
     "evidence_texts": [
       "Hampir kebanyakan warga di kampung kami ini adalah buruh tani. Hanya beberapa orang yang memiliki sawah, dapat dihitung dengan jari. Setiap hari kami harus menumpahkan tenaga di ladang. Dapat dibayangkan keletihan kami bila malam menjelang. Tentulah kehadiran Darko membuat kampung kami lebih menggeliat, makin bergairah."
     ],
     "context": "C. Membandingkan Nilai dan Kebahasaan Hikayat dengan Cerpen > Membandingkan Penggunaan Bahasa dalam Cerpen dan Hikayat > b. Penggunaan Konjungsi",
     "page": 139,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -1391,7 +1391,7 @@
     "source_file": "Kelas X Bahasa Indonesia BS press",
     "mata_pelajaran": "Bahasa Indonesia",
     "query_type": "konteks_luas",
-    "query": "Bagaimana kondisi akses transportasi warga serta dampak perluasan wilayah yang diakibatkan oleh banjir di daerah tersebut?",
+    "query": "Bagaimana kondisi akses transportasi warga Desa Rantau Gedang akibat banjir, dan apa dampaknya bagi keselamatan warga?",
     "evidence_texts": [
       "Akibat  banjir,  akses  darat  dari  Desa  Rantau  Gedang  menuju  pusat  kota putus total. Untuk mencapai pusat kota, akses satu-satunya yang bisa dilalui warga hanya melalui aliran sungai yang sedang meluap. Mereka menggunakan perahu kecil. Hal tersebut tentu mengancam keselamatan warga.",
       "Papuk, salah seorang warga, mengaku belum menerima bantuan apa pun dari  Pemerintah  Daerah  Aceh  Singkil.  Warga  berharap  pemerintah  dapat segera  menyalurkan  bantuan  seperti  pakaian,  makanan,  dan  air  bersih. Sebab, warga mulai kehabisan bahan makanan. Hingga kini, curah hujan di Aceh Singkil masih tinggi sehingga kemungkinan ketinggian air terus naik.",
@@ -1400,7 +1400,7 @@
     "context": "D. Berlatih Praktik Debat > Berita 1",
     "page": 207,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -1430,10 +1430,8 @@
     "context": "B. Answer the comprehension questions below based on the dialog. > Paragraph form:",
     "page": 114,
     "notes": "",
-    "gen_status": "perlu_dicek",
-    "gen_issues": [
-      "tidak ada di jawaban LLM"
-    ]
+    "gen_status": "diterima_manual",
+    "gen_issues": []
   },
   {
     "query_id": "B14-Q3",
@@ -1447,10 +1445,8 @@
     "context": "A. Look at the picture. > Let's play rock, paper, and scissors.",
     "page": 37,
     "notes": "",
-    "gen_status": "perlu_dicek",
-    "gen_issues": [
-      "tidak ada di jawaban LLM"
-    ]
+    "gen_status": "diterima_manual",
+    "gen_issues": []
   },
   {
     "query_id": "B14-Q4",
@@ -1464,10 +1460,8 @@
     "context": "B. Answer the comprehension questions below based on the dialog. > McMaster Mini-Med School",
     "page": 92,
     "notes": "",
-    "gen_status": "perlu_dicek",
-    "gen_issues": [
-      "tidak ada di jawaban LLM"
-    ]
+    "gen_status": "diterima_manual",
+    "gen_issues": []
   },
   {
     "query_id": "B14-Q5",
@@ -1567,14 +1561,14 @@
     "source_file": "Kelas X Matematika BS press",
     "mata_pelajaran": "Matematika",
     "query_type": "definisi",
-    "query": "Apa yang menjadi fokus penilaian pada konsep nilai mutlak dalam pergerakan langkah pasukan?",
+    "query": "Pada konsep nilai mutlak dengan contoh pergerakan langkah pasukan, apa yang diperhitungkan dari setiap pergerakan?",
     "evidence_texts": [
       "Besar  pergerakan  langkah  pasukan  tersebut  merupakan  nilai  mutlak, tidak  ditentukan  arah.  Contoh,  'maju  4  langkah' ,  berarti  mutlak  4  langkah dari posisi diam dan 'mundur 3 langkah' , berarti mutlak 3 langkah dari posisi diam. Dalam hal ini, yang dilihat adalah nilainya, bukan arahnya."
     ],
     "context": "BAB 1 > C. Materi Pembelajaran > 1.1 Konsep Nilai Mutlak > Cerita Pertama",
     "page": 11,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -1738,17 +1732,15 @@
     "source_file": "Kelas X PPKn BS press",
     "mata_pelajaran": "PPKn",
     "query_type": "fakta",
-    "query": "Pasal berapa dalam UUD Negara Republik Indonesia Tahun 1945 yang menegaskan bahwa Indonesia adalah negara kepulauan?",
+    "query": "Pasal berapa dalam UUD 1945 yang menegaskan bahwa Indonesia adalah negara kepulauan?",
     "evidence_texts": [
       "Indonesia adalah negara kepulauan. Hal itu ditegaskan dalam Pasal 25 A UUD Negara Republik Indonesia  Tahun 1945 yang menyatakan bahwa Negara Kesatuan Republik Indonesia adalah sebuah negara kepulauan yang berciri nusantara  dengan  wilayah  yang  batas-batas  dan  hak-haknya  ditetapkan oleh undang-undang. Adanya ketentuan ini dalam UUD Negara Republik Indonesia  Tahun  1945  dimaksudkan  untuk  mengukuhkan  kedaulatan wilayah Negara Kesatuan Republik Indonesia. Hal ini penting dirumuskan agar ada penegasan secara  konstitusional  batas  wilayah  Indonesia  di tengah  potensi  perubahan batas geografis sebuah negara akibat gerakan separatisme,  sengketa  perbatasan  antarnegara,  atau  pendudukan  oleh negara asing."
     ],
     "context": "A. Wilayah Negara Kesatuan Republik Indonesia > 1. Memetakan Wilayah Negara Kesatuan Republik Indonesia",
     "page": 49,
     "notes": "",
-    "gen_status": "perlu_dicek",
-    "gen_issues": [
-      "tidak ada di jawaban LLM"
-    ]
+    "gen_status": "revisi_manual",
+    "gen_issues": []
   },
   {
     "query_id": "B17-Q2",
@@ -1878,14 +1870,14 @@
     "source_file": "Kelas X Prakarya dan Kewirausahaan BS Sem 1 press",
     "mata_pelajaran": "Prakarya Dan Kewirausahaan",
     "query_type": "definisi",
-    "query": "Apa pengertian dari biaya produksi dalam perhitungan harga jual produk budi daya tanaman pangan?",
+    "query": "Apa yang dimaksud dengan biaya produksi dalam usaha budi daya tanaman pangan, dan apa saja unsur biayanya?",
     "evidence_texts": [
       "Harga jual produk adalah sejumlah harga  yang dibebankan kepada konsumen yang  dihitung  dari  biaya  produksi  dan  biaya  lain  di  luar  produksi  seperti biaya distribusi dan promosi. Biaya produksi adalah biaya-biaya yang harus dikeluarkan untuk terjadinya produksi usahan, budi daya tanaman pangan. Unsur biaya produksi adalah biaya bahan baku, biaya tenaga kerja dan biaya overhead .  Secara  umum,  biaya overhead dibedakan  atas  biaya overhead tetap yaitu biaya overhead yang jumlahnya tidak berubah walaupun jumlah produksinya berubah dan biaya overhead variabel, yaitu biaya overhead yang jumlahnya  berubah  secara  proporsional  sesuai  dengan  perubahan  jumlah produksi. Biaya yang termasuk ke dalam overhead adalah biaya listrik, bahan bakar minyak, dan biaya-biaya lain yang dikeluarkan untuk mendukung proses produksi. Jumlah biaya-biaya yang dikeluarkan tersebut menjadi Harga Pokok Produksi (HPP)."
     ],
     "context": "C. Perhitungan Biaya Budi Daya Tanaman Pangan",
     "page": 96,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -1939,7 +1931,7 @@
     "source_file": "Kelas X Prakarya dan Kewirausahaan BS Sem 1 press",
     "mata_pelajaran": "Prakarya Dan Kewirausahaan",
     "query_type": "konteks_luas",
-    "query": "Apa saja unsur-unsur yang terlibat dalam prinsip perpindahan suatu objek berdasarkan analisis kegiatan transportasi?",
+    "query": "Apa saja unsur yang terlibat dalam proses perpindahan orang atau barang pada kegiatan transportasi?",
     "evidence_texts": [
       "Transportasi  secara  prinsip  adalah  proses  perpindahan  orang  atau  barang. Perpindahan  dapat  menempuh  jarak  yang  dekat,  sedang  maupun  jauh. Contoh-contoh  alat  transportasi  yang  telah  dibahas  adalah  perpindahan untuk jarak yang jauh, seperti dari tempat berburu ke tempat tinggal, dari satu kota ke kota lain maupun dari satu negara ke negara lain. Pada keseharian ,terdapat  alat  transportasi  atau  alat  bantu  perpindahan  jarak  sedang  di antaranya tangga berjalan (eskalator), ban berjalan (eskavator), atau papan yang dipakai untuk meluncur dari dataran yang lebih tinggi.",
       "Sekarang, mari kita perhatikan kegiatan perpindahan jarak dekat dari orang atau barang yang ada di sekitar kita. Pada perpindahan jarak pendek, manusia dapat  menempuhnya  dengan  berjalan,  sedangkan  barang  tidak  dapat berjalan sendiri. Pergerakan pada jarak yang pendek, manusia dapat bergerak sendiri dari satu titik ke titik lainnya. Berbeda dengan barang, sedekat apa pun jaraknya, dibutuhkan sarana transportasi yang dapat membantu perpindahan barang dari satu tempat ke tempat lainnya. Sebuah contoh sederhana adalah membawa beberapa buah gelas berisi air minum dari dapur ke ruang tamu dengan  menggunakan  baki.  Baki  merupakan  sarana  transportasi  yang digunakan untuk perpindahan gelas dari dapur ke ruang tamu. Pada kegiatan menimba air dari dalam sumur, wadah air yang diturunkan dengan bantuan tali  dan  katrol  dapat  disebut  sebagai  alat  transportasi.  Baki  membantu perpindahan secara horizontal sedangkan wadah air, tali dan katrol membantu perpindahan secara vertikal.",
@@ -1948,7 +1940,7 @@
     "context": "B. Perencanaan Usaha Produk Teknologi Transportasi dan Logistik",
     "page": 41,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -1971,17 +1963,15 @@
     "source_file": "Kelas X Prakarya dan Kewirausahaan BS Sem 2 press",
     "mata_pelajaran": "Prakarya Dan Kewirausahaan",
     "query_type": "fakta",
-    "query": "Sebutkan contoh aplikasi media sosial yang sangat familiar dan dapat dimanfaatkan untuk media promosi makanan awetan!",
+    "query": "Apa saja contoh aplikasi media sosial yang bisa dimanfaatkan untuk media promosi makanan awetan?",
     "evidence_texts": [
       "Keberadaan  media  sosial  saat  ini  sudah  begitu  menjamur,  dimana berbagai  kalangan  sudah  sangat  familiar  dengan  facebook,  twitter, instagram  dan  lainnya.  Hal  ini  tentu  bisa  dimanfaatkan  untuk  media promosi yang efektif dan efesien."
     ],
     "context": "D. Pemasaran Langsung Makanan Awetan dari Bahan Hewani > 3. Media Sosial",
     "page": 121,
     "notes": "",
-    "gen_status": "perlu_dicek",
-    "gen_issues": [
-      "tidak ada di jawaban LLM"
-    ]
+    "gen_status": "revisi_manual",
+    "gen_issues": []
   },
   {
     "query_id": "B19-Q3",
@@ -2049,7 +2039,7 @@
     "source_file": "Kelas X Prakarya dan Kewirausahaan BS Sem 2 press",
     "mata_pelajaran": "Prakarya Dan Kewirausahaan",
     "query_type": "konteks_luas",
-    "query": "Jelaskan fungsi utama, pembagian jenis, serta penggunaan material dan identitas pada kemasan produk kerajinan!",
+    "query": "Bagaimana fungsi, jenis, dan material kemasan yang tepat untuk kerajinan dengan inspirasi budaya lokal?",
     "evidence_texts": [
       "Kemasan  untuk  kerajinan  berfungsi  untuk  melindungi  produk  dari  kerusakan serta  memberikan kemudahan membawa dari tempat produksi hingga sampai ke konsumen. Kemasan juga berfungsi untuk menambah daya tarik, dan sebagai identitas  atau brand dari  produk  tersebut.  Fungsi  kemasan  didukung  oleh pemilihan  material,  bentuk,  warna,  teks  dan  grafis  yang  tepat.  Material  yang digunakan  untuk  membuat  kemasan  beragam  bergantung  pada  produk  yang akan  dikemas.  Produk  yang  mudah  rusak  harus  menggunakan  kemasan  yang memiliki  material  berstruktur.  Pemilihan  material  juga  disesuaikan  dengan identitas  atau brand dari  produk  tersebut.  Daya  tarik  dan  identitas,  selain",
       "Kemasan dapat dibagi menjadi 3 (tiga), kemasan primer, kemasan sekunder dan kemasan tersier. Kemasan yang melekat pada produk disebut sebagai kemasan primer. Kemasan sekunder berisi beberapa kemasan primer yang berisi produk. Kemasan  untuk  distribusi  disebut  kemasan  tersier.  Kemasan  primer  produk melindungi  produk  dari  benturan  dan  kotoran,  berfungsi  menampilkan  daya tarik  dari  produk  serta  memberikan  kemudahan  untuk  distribusi  dari  tempat produksi ke tempat penjualan. Perlindungan bisa diperoleh dari kemasan tersier yang  membuat kemasan beragam bergantung pada produk yang akan dikemas. Kemasan produk sebaiknya memberikan identitas atau brand dari produk tersebut atau dari produsennya.",
@@ -2058,10 +2048,8 @@
     "context": "B. Perancangan dan Produksi Kerajinan dengan Inspirasi Objek Budaya Lokal > 4. Perencanaan Produksi > Kemasan Kerajinan dengan Inspirasi Objek Budaya Lokal",
     "page": 26,
     "notes": "",
-    "gen_status": "perlu_dicek",
-    "gen_issues": [
-      "tidak ada di jawaban LLM"
-    ]
+    "gen_status": "ok",
+    "gen_issues": []
   },
   {
     "query_id": "B20-Q1",
@@ -2113,14 +2101,14 @@
     "source_file": "Kelas X Sejarah BS press",
     "mata_pelajaran": "Sejarah",
     "query_type": "definisi",
-    "query": "Apakah takson yang dianggap paling penting dalam sejarah manusia sebelum mencapai tahapan Homo sapiens?",
+    "query": "Jenis manusia purba apa yang dianggap paling penting dalam sejarah manusia sebelum mencapai tahap Homo sapiens, berdasarkan temuan di Sangiran?",
     "evidence_texts": [
       "Sangiran  pertama  kali  ditemukan  dan  diteliti oleh  P.E.C.  Schemulling  tahun  1864,  dengan  laporan penemuan  fosil  vertebrata  dari  Kalioso,  bagian  dari wilayah  Sangiran.  Semenjak  dilaporkan  Schemulling situs  itu  seolah-olah  terlupakan  dalam  waktu  yang lama. Eugene Dubois juga pernah datang ke Sangiran, akan tetapi ia kurang tertarik dengan temuan-temuan di  wilayah  Sangiran.  Pada  1934,  Gustav  Heindrich Ralph  von    Koenigswald  menemukan  artefak  litik  di wilayah  Ngebung  yang  terletak  sekitar  dua  kilometer di barat laut kubah Sangiran. Artefak litik itulah yang kemudian menjadi temuan penting bagi Situs Sangiran. Semenjak penemuan von Koenigswald, Situs Sangiran menjadi sangat terkenal berkaitan dengan penemuanpenemuan  fosil Homo erectus secara  sporadis  dan berkesinambungan. Homo erectus adalah takson paling penting dalam sejarah manusia, sebelum masuk pada tahapan manusia Homo sapiens , manusia modern."
     ],
     "context": "C. Mengenal Manusia Purba > 1. Sangiran",
     "page": 28,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -2176,7 +2164,7 @@
     "source_file": "Kelas X Seni Budaya BS Sem 1 press",
     "mata_pelajaran": "Seni Budaya",
     "query_type": "fakta",
-    "query": "Alat perkusif apa saja yang digunakan oleh dua kelompok dalam permainan musik Cublak Cublak Suweng?",
+    "query": "Berapa kelompok yang harus dibentuk untuk memainkan dua pola ritmik yang dipelajari pada Bagian B?",
     "evidence_texts": [
       "Bagaimana apabila dua pola ritmik yang telah kita pelajari dalam Bagian B?  Untuk  melakukannya,  bentuklah  dua  kelompok  untuk  memainkan  dua pola  ritmik  itu.  Masing-masing  kelompok  menggunakan alat perkusif yang berbeda nada dan warna bunyinya. Perhatikan contoh berikut."
     ],
@@ -2267,7 +2255,7 @@
     "source_file": "Kelas X Seni Budaya BS Sem 1 press",
     "mata_pelajaran": "Seni Budaya",
     "query_type": "konteks_luas",
-    "query": "Bagaimana kaitan antara nilai budaya, seni musik tradisional sebagai simbol, dan contoh melodi awal lagu Keroncong Kemayoran?",
+    "query": "Bagaimana kaitan antara nilai budaya dan seni musik tradisional sebagai simbol hasil aktivitas manusia?",
     "evidence_texts": [
       "Pada  setiap  benda  alam  yang  tercipta,  disentuh  dan  dimodifikasi  oleh manusia  untuk  diberinya  bentuk  baru,  maka  akan  bernilai.  Oleh  sebab  itu setiap karya seni budaya akan memiliki nilai dan fungsi tertentu sesuai dengan tujuannya,  hasil  karya  seni  itu  menunjukkan  maksud  dan  mengandung gagasan atau ide dari penciptanya. Salah satu  nilai karya  seni budaya itu dapat terlihat melalui suatu bentuk seni musik tradisional. Nilai merupakan sistem budaya yang cukup penting untuk dimaknai, karena nilai merupakan suatu konsep  yang  dipandang  baik  untuk  digunakan  sebagai  acuan  tingkah  laku dalam kehidupan masyarakat.",
       "Sebagaimana dikatakan Sedyawati (1993) bahwa: 'Nilai seni memiliki arti sebagai nilai budaya yang didapatkan khusus dalam bidang seni yang berkenaan dengan hakikat karya seni dan hakikat berkesenian' . Merujuk pandangan itu kita  dapat  memaknai  bahwa  kesenian  khususnya  seni  musik  merupakan simbol dari suatu hasil aktivitas manusia didalam menjalani kehidupannya, dan hasil kreativitas bermusik yang memiliki nilai estetis.",
@@ -2276,7 +2264,7 @@
     "context": "BAB 3 Musik Tradisional > B. Musik Sebagai Simbol > 2. Nilai Estetika Musik",
     "page": 78,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -2375,7 +2363,7 @@
     "source_file": "Kelas X Seni Budaya BS Sem 2 press",
     "mata_pelajaran": "Seni Budaya",
     "query_type": "konteks_luas",
-    "query": "Bagaimanakah tahapan evaluasi dalam kritik musik serta kaitannya dengan pemilihan karya berbasis instrumen yang diilhami oleh kebudayaan Indonesia?",
+    "query": "Bagaimana tahap evaluasi dilakukan dalam penulisan kritik musik, dan apa yang melandasi penilaian seorang kritikus?",
     "evidence_texts": [
       "Tahap evaluasi, mengacu pada suatu proses ketika kritikus menyatakan pandangan atau kritiknya terhadap musik yang dimainkan. Pada tahap ini lah kritikus memberi penilaian. Namun, penilaian yang diberikan oleh seorang kritikus bukan penilaian subjektif yang tidak berdasar, tetapi penilaian yang dilatarbelakangi  oleh  pemahaman  mendalam  terhadap  musik,  kemampuan menganalisis musik, dan kemampuan memaknai musik yang dimainkan. Inti dalam tahap ini adalah 'baik' atau 'buruk' , 'benar' atau 'salah' , atau 'berhasil' atau  'gagal' .  Penilaian  terhadap  'baik' ,  'benar' ,  atau  'berhasil'  berhubungan dengan  penilaian-penilaian positif yang  ditemukan  kritikus,  sedangkan penilaian terhadap 'buruk' , 'salah' , atau 'gagal' berhubungan dengan penilaianpenilaian negatif. Apa pun bentuk penilaian itu, positif atau negatif, memiliki tujuan yang baik dalam pembelajaran musik di sekolah, yaitu memotivasi serta mendukung potensi dan pengetahuan siswa dalam bidang musik. Perhatikan kritik musik dalam tahap evaluasi berikut:",
       "Bahwa gamelan itu asosiasinya Indonesia, sekalip un Thailand dan Filipina juga  mempunyainya,  tidak  demikian  halnya  dengan  karya-karya  yang diilhami  Indonesia  tapi  dengan  instrumentasi  nongamelan.  Debussy, Britten,  de  Leeuw,  Poulenc,  Schaat,  dll,  pada  karya-karyanya  tertentu",
@@ -2384,7 +2372,7 @@
     "context": "BAB 12 Kritik Musik > C. Langkah-Langkah dan Penulisan Kritik Musik > Realitas Pop yang Art ifisial",
     "page": 103,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -2500,14 +2488,14 @@
     "source_file": "PJOK_BS_KLS_X",
     "mata_pelajaran": "PJOK",
     "query_type": "fakta",
-    "query": "Aktivitas apa yang dijalani seseorang saat menguasai kemahiran motorik secara spontan demi membedakan tindakan yang tepat dan keliru?",
+    "query": "Melalui proses apa kebanyakan orang mempelajari keterampilan gerak secara tidak sengaja?",
     "evidence_texts": [
       "Kebanyakan dari kita mempelajari keterampilan gerak secara tidak sengaja melalui proses eksplorasi dan eksperimen untuk mengetahui benar atau salah nya. Ternyata dengan memberikan waktu dan membiarkan kita membuat kesalahan, kita belajar dan sampai akhirnya dapat menguasai suatu keterampilan gerak."
     ],
     "context": "A. Beradaptasi dengan Situasi Gerak yang Menantang > 3. Beradaptasi Melalui Pembelajaran yang Tidak Disengaja > a. Pembelajaran yang Tidak Disengaja dalam Keterampilan Gerak",
     "page": 29,
     "notes": "",
-    "gen_status": "ok",
+    "gen_status": "revisi_manual",
     "gen_issues": []
   },
   {
@@ -2638,7 +2626,7 @@
     "source_file": "Sejarah-BS-KLS-X",
     "mata_pelajaran": "Sejarah",
     "query_type": "definisi",
-    "query": "Apakah yang dimaksud dengan Indische Partij dalam riwayat perjuangan politik yang dibangun Soewardi pada tanggal 25 Desember 1912?",
+    "query": "Apa yang dimaksud dengan Indische Partij yang didirikan pada 25 Desember 1912?",
     "evidence_texts": [
       "Soewardi lantas berkiprah di dunia jurnalistik. Sediotomo , Midden Java , De  Expres , Oetoesan  Hindia , Kaoem  Moeda , Tjahaja  Timoer , dan Poesara adalah beberapa media yang pernah menjadi pelabuhan kariernya.  Pada  saat  yang  bersamaan,  ia  pun  berkiprah  di  dunia politik.  Sempat  bergabung  dengan  Boedi  Oetomo,  ia  bersama Douwes Dekker dan dr. Cipto Mangoenkoesoemo lantas mendirikan Indische Partij pada 25 Desember 1912."
     ],

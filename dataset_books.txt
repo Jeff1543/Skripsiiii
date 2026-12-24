@@ -1,6 +1,6 @@
 # Daftar buku (source_file) yang dipakai sebagai knowledge base, 1 nama per baris.
 # Dihasilkan dari aturan default: kelas 10 & bukan buku guru (BG) -> 25 buku dari 128 file yang ada.
-# Skripsi menyebut 26 buku: TAMBAH/KURANGI baris di sini sampai tepat 26 (baris berawalan # diabaikan).
+# Skripsi memakai 25 buku (sesuai daftar di bawah); baris berawalan # diabaikan.
 # Perhatikan: beberapa mapel punya 2 versi (mis. 'Bahasa_Indonesia_BS_KLS_X_Rev' dan 'Kelas X Bahasa Indonesia BS press').
 Bahasa_Indonesia_BS_KLS_X_Rev
 Dasar-Kimia-Analisis-BS-KLS-X

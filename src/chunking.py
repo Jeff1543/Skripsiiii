@@ -544,33 +544,58 @@ def run_chunking(
     output_dir: Optional[Path] = None,
     verbose: bool = True,
     combine: bool = True,
+    reuse: bool = True,
 ) -> Dict[str, Any]:
+    """Chunking satu strategi.
+
+    reuse=True (default): buku yang file <buku>_chunks.jsonl-nya sudah ada DIBACA saja (tidak
+    dichunk dan tidak ditulis ulang); hanya buku yang belum ada yang dichunk. reuse=False memaksa
+    chunking ulang semuanya dan menghapus hasil lama.
+    """
     if strategy not in STRATEGY_FUNCS:
         raise ValueError(f"Strategi tidak dikenal: {strategy}. Pilihan: {list(STRATEGY_FUNCS)}")
+
+    output_dir = output_dir or (config.CHUNKS_DIR / strategy)
+    output_dir.mkdir(parents=True, exist_ok=True)
 
     import gc
     import torch
 
-    output_dir = output_dir or (config.CHUNKS_DIR / strategy)
-    output_dir.mkdir(parents=True, exist_ok=True)
-    # Hapus hasil run sebelumnya supaya chunk dari buku yang sudah tidak dipakai tidak ikut ter-ingest.
-    for old in output_dir.glob("*.jsonl"):
-        old.unlink()
+    if not reuse:
+        # Paksa ulang: hapus hasil lama supaya chunk dari buku yang sudah tidak dipakai tidak ikut ter-ingest.
+        for old in output_dir.glob("*.jsonl"):
+            old.unlink()
     reset_hybrid_stats()
     align_totals = {"n_chunks": 0, "n_aligned": 0, "n_exact": 0}
 
     chunk_fn = STRATEGY_FUNCS[strategy]
     needs_embedder = strategy in ("semantic", "hybrid")
-    embedder = get_chunking_embedder() if needs_embedder else None
+    embedder = None            # dimuat malas: hanya kalau memang ada buku yang perlu dichunk
 
     results: Dict[str, Any] = {}
     total_chunks = 0
 
+    n_reused = 0
+    seen_files = set()
     for doc in load_dataset(dataset_dir=dataset_dir, verbose=verbose):
+        out_path = output_dir / f"{doc.source_file}_chunks.jsonl"
+        seen_files.add(out_path.name)
+        if reuse and out_path.exists() and out_path.stat().st_size > 0:
+            with open(out_path, encoding="utf-8") as fh:        # sudah ada -> BACA saja, jangan tulis ulang
+                n = sum(1 for line in fh if line.strip())
+            total_chunks += n
+            n_reused += 1
+            results[doc.source_file] = {"output": str(out_path), "chunks": n, "reused": True}
+            if verbose:
+                print(f"[chunking:{strategy}] '{doc.source_file}' sudah ada ({n} chunk), dibaca saja.")
+            continue
+
         if verbose:
             print(f"[chunking:{strategy}] Memproses '{doc.source_file}'...")
 
         if needs_embedder:
+            if embedder is None:
+                embedder = get_chunking_embedder()
             chunks = chunk_fn(doc, embedder=embedder)
         else:
             chunks = chunk_fn(doc)
@@ -579,7 +604,6 @@ def run_chunking(
         for key in align_totals:
             align_totals[key] += a[key]
 
-        out_path = output_dir / f"{doc.source_file}_chunks.jsonl"
         n = chunks_to_jsonl(chunks, out_path)
         total_chunks += n
         results[doc.source_file] = {"output": str(out_path), "chunks": n}
@@ -591,12 +615,22 @@ def run_chunking(
         if torch.cuda.is_available():
             torch.cuda.empty_cache()
 
+    for old in output_dir.glob("*.jsonl"):                      # buang chunk buku yang sudah tidak ada di dataset
+        if old.name not in seen_files:
+            old.unlink()
+
     rate = align_totals["n_aligned"] / align_totals["n_chunks"] if align_totals["n_chunks"] else 1.0
     stats = {"alignment": {**align_totals, "rate": rate}}
     if strategy == "hybrid":
         stats["hybrid"] = dict(HYBRID_STATS)
-    with open(config.CHUNKS_DIR / f"{strategy}_stats.json", "w", encoding="utf-8") as f:
-        json.dump({"total_chunks": total_chunks, **stats}, f, indent=2)
+    stats_path = config.CHUNKS_DIR / f"{strategy}_stats.json"
+    if n_reused and stats_path.exists():
+        with open(stats_path, encoding="utf-8") as fh:           # sebagian dibaca -> statistik lama dipertahankan
+            stats = {k: v for k, v in json.load(fh).items() if k != "total_chunks"}
+        rate = stats.get("alignment", {}).get("rate", rate)
+    else:
+        with open(stats_path, "w", encoding="utf-8") as f:
+            json.dump({"total_chunks": total_chunks, **stats}, f, indent=2)
 
     if verbose:
         print(f"[chunking:{strategy}] Selesai. Total chunk: {total_chunks} | posisi span terpetakan: {rate:.1%}")
@@ -605,7 +639,11 @@ def run_chunking(
 
     combined_path = None
     if combine:
-        combined_path = combine_strategy_jsonl(strategy, chunks_dir=output_dir, verbose=verbose)
+        gabungan = config.CHUNKS_DIR / f"{strategy}.json"
+        if n_reused and not (len(results) - n_reused) and gabungan.exists():
+            combined_path = gabungan                             # semua dibaca -> file gabungan tidak ditulis ulang
+        else:
+            combined_path = combine_strategy_jsonl(strategy, chunks_dir=output_dir, verbose=verbose)
 
     return {
         "strategy": strategy,

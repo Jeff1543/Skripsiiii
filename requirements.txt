@@ -1,4 +1,8 @@
-# Versi di bawah = versi yang dipakai saat pipeline dijalankan (Python 3.12, CPU).
+# Versi di bawah = versi yang dipakai saat pipeline dijalankan (Python 3.12).
+# GPU NVIDIA: torch diambil dari index CUDA di bawah ini. Ganti "cu128" sesuai CUDA-mu
+# (lihat https://pytorch.org/get-started/locally). Tanpa GPU: hapus baris --extra-index-url ini.
+--extra-index-url https://download.pytorch.org/whl/cu130
+
 python-dotenv==1.2.1
 numpy==2.4.6
 pandas==3.0.3
@@ -12,3 +16,4 @@ torch==2.12.0
 transformers==5.12.1
 sentence-transformers==5.6.0
 qdrant-client==1.18.0
+scikit-posthocs
